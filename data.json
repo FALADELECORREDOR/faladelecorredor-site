@@ -1,88 +1,572 @@
 {
-  "site": {
-    "name": "FALA DELE CORREDOR",
-    "url": "https://www.faladelecorredor.com.br",
-    "email": "faladelecorredor@gmail.com",
-    "instagram": "https://www.instagram.com/faladelecorredor/",
-    "tiktok": "https://www.tiktok.com/@faladelecorredor",
-    "strava": "https://www.strava.com/athletes/1201524984",
-    "updated": "2026-11-21"
+ "site": {
+  "name": "FALA DELE CORREDOR",
+  "url": "https://www.faladelecorredor.com.br",
+  "email": "faladelecorredor@gmail.com",
+  "instagram": "https://www.instagram.com/faladelecorredor/",
+  "tiktok": "https://www.tiktok.com/@faladelecorredor",
+  "strava": "https://www.strava.com/athletes/1201524984",
+  "updated": "2026-11-28",
+  "stravaFollow": "https://www.strava.com/athletes/1201524984"
+ },
+ "promobar": [
+  {
+   "text": "Rumo à Meia Maratona do Rio, maio de 2027",
+   "link": "#provas",
+   "cta": "Ver o plano"
   },
-
-  "promobar": [
-    {"text": "Black Friday: cupons dos parceiros com até 15% OFF", "link": "parceiros.html", "cta": "Ver cupons"},
-    {"text": "Rumo à Meia Maratona do Rio, maio de 2027", "link": "provas.html", "cta": "Ver o plano"},
-    {"text": "Marcas: mídia kit atualizado de novembro", "link": "marcas.html", "cta": "Abrir"}
-  ],
-
-  "numbers": [
-    {"value": "65 mil", "label": "pessoas alcançadas em um único post"},
-    {"value": "149,7 mil", "label": "visualizações no Instagram em 30 dias"},
-    {"value": "66,7%", "label": "das visualizações vêm de quem ainda não me segue"},
-    {"value": "-31 kg", "label": "de 120 kg para 89 kg correndo"}
-  ],
-
-  "instagram": {"period": "14/10 a 12/11/2026", "followers": "2.432", "views": "149,7 mil", "engaged": "3,8 mil", "nonFollowers": "66,7%", "interactions": "11,4 mil", "newFollowers": "+1.146"},
-  "tiktok": {"period": "28 dias até 02/11/2026", "followers": "237", "views": "4,6 mil", "growth": "+41,3%", "best": "626"},
-
-  "audience": {
-    "ages": [["18–24", 2.2], ["25–34", 31.7], ["35–44", 44.1], ["45–54", 13.7], ["55+", 8.2]],
-    "gender": [["Homens", 45.0], ["Mulheres", 42.3], ["Outros", 12.7]],
-    "cities": [["Rio de Janeiro", 49.6], ["Niterói", 5.9], ["São Paulo", 5.4], ["São Gonçalo", 2.4]]
+  {
+   "text": "Cupons dos parceiros valendo no site de cada marca",
+   "link": "#parceiros",
+   "cta": "Ver cupons"
   },
-
-  "posts": [
-    {"img": "post-sorteio", "type": "Carrossel", "date": "27/10", "title": "Sorteio Circuito das Estações", "big": "65 mil", "bigLabel": "pessoas alcançadas", "note": "5.991 comentários, 271 compartilhamentos e +473 seguidores com um único post.", "url": "https://www.instagram.com/faladelecorredor/p/DfAE44mkXru/"},
-    {"img": "post-5k", "type": "Carrossel", "date": "23/10", "title": "Quão lento é um 5K de 30 minutos?", "big": "19,5 mil", "bigLabel": "visualizações", "note": "12,4 mil contas alcançadas, 57 compartilhamentos e 35 salvamentos.", "url": "https://www.instagram.com/faladelecorredor/p/De18QMUEY2A/"},
-    {"img": "post-ding", "type": "Reels", "date": "23/10", "title": "Quando estiver tendo um dia ruim", "big": "2,8 mil", "bigLabel": "visualizações", "note": "88 curtidas e 17 compartilhamentos.", "url": "https://www.instagram.com/faladelecorredor/reel/De2Dq_6JPE1/"},
-    {"img": "post-veem", "type": "Carrossel", "date": "22/10", "title": "Como meu treinador me vê", "big": "2,4 mil", "bigLabel": "visualizações", "note": "Humor de identificação: 84 curtidas.", "url": "https://www.instagram.com/faladelecorredor/p/DezZdJNEYIi/"},
-    {"img": "post-2mil", "type": "Carrossel", "date": "06/11", "title": "Fala dos 2.000", "big": "1,5 mil", "bigLabel": "visualizações", "note": "16 comentários de parabéns.", "url": "https://www.instagram.com/faladelecorredor/p/DfZ7U-ikXDC/"},
-    {"img": "post-racereport", "type": "Reels", "date": "10/11", "title": "Race report Hoka Speed Run", "big": "759", "bigLabel": "visualizações", "note": "Relato sincero da lesão no km 9.", "url": "https://www.instagram.com/faladelecorredor/reel/DfkH-b0hhRS/"}
+  {
+   "text": "Me segue no Strava e acompanha cada treino",
+   "link": "#strava",
+   "cta": "Ver treinos"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "65 mil",
+   "label": "pessoas alcançadas em um único post"
+  },
+  {
+   "value": "148,4 mil",
+   "label": "visualizações no Instagram em 30 dias"
+  },
+  {
+   "value": "66,7%",
+   "label": "das visualizações vêm de quem ainda não me segue"
+  },
+  {
+   "value": "-31 kg",
+   "label": "de 120 kg para 89 kg correndo"
+  }
+ ],
+ "instagram": {
+  "period": "30/10 a 28/11/2026",
+  "followers": "2.479",
+  "views": "148,4 mil",
+  "engaged": "3,5 mil",
+  "nonFollowers": "66,7%",
+  "interactions": "11,1 mil",
+  "newFollowers": "+1.239"
+ },
+ "tiktok": {
+  "period": "28 dias até 02/11/2026",
+  "followers": "237",
+  "views": "4,6 mil",
+  "growth": "+41,3%",
+  "best": "626"
+ },
+ "audience": {
+  "ages": [
+   [
+    "18–24",
+    2.2
+   ],
+   [
+    "25–34",
+    31.7
+   ],
+   [
+    "35–44",
+    44.1
+   ],
+   [
+    "45–54",
+    13.7
+   ],
+   [
+    "55+",
+    8.2
+   ]
   ],
-
-  "partnerPosts": [
-    {"brand": "Hound Running", "title": "Os 3 testes do meu boné", "img": "partner-hound-3", "type": "Reels", "date": "20/10", "note": "2,4 mil visualizações, 1,8 mil contas alcançadas e 14 comentários, com o cupom FALADELE.", "url": "https://www.instagram.com/faladelecorredor/reel/DeuPIoERTfB/"},
-    {"brand": "Dobro", "title": "O suspense do lançamento", "img": "partner-dobro-2", "type": "Carrossel", "date": "28/10", "note": "Teaser do Sport Whey Protein. 1,4 mil visualizações e 13 comentários com palpites.", "url": "https://www.instagram.com/faladelecorredor/p/DfCs2iHkZYG/"},
-    {"brand": "Viggi", "title": "Fiquei na dúvida, levei os 3", "img": "partner-viggi-bf", "type": "Reels", "date": "11/11", "note": "Black November: compre 2 leve 3 e o cupom FALADELECORREDOR. 674 visualizações em 2 dias.", "url": "https://www.instagram.com/faladelecorredor/reel/DfmwRZBhBvX/"},
-    {"brand": "Hound Running", "title": "Monta o kit comigo", "img": "partner-hound-bf", "type": "Carrossel", "date": "12/11", "note": "Black Friday com a conta aberta de 3 kits: leve 3 pague 2, mais 15% com FALADELE.", "url": "https://www.instagram.com/faladelecorredor/p/DfpPO-UEWoX/"}
+  "gender": [
+   [
+    "Homens",
+    45.0
+   ],
+   [
+    "Mulheres",
+    42.3
+   ],
+   [
+    "Outros",
+    12.7
+   ]
   ],
-
-  "brands": [
-    {"name": "Hound Running", "short": "HOUND", "segment": "Vestuário e acessórios de corrida", "img": "hound-corrida", "url": "https://houndrunning.com.br/", "code": "FALADELE", "off": "15% OFF",
-     "promos": [{"text": "Leve 3, pague 2 na Black Friday", "until": "2026-11-30"}], "result": "Quase R$ 3 mil em vendas pelo meu cupom em um mês."},
-    {"name": "Viggi", "short": "VIGGI", "segment": "Óculos de corrida e acessórios", "img": "selfie-viggi", "url": "https://viggibr.com.br/", "code": "FALADELECORREDOR", "off": "10% OFF",
-     "promos": [{"text": "Black November: compre 2, leve 3", "until": "2026-11-27"}]},
-    {"name": "Dobro", "short": "DOBRO", "segment": "Suplementação: géis, creatina e sais", "img": "dobro-pote", "url": "https://soudobro.com.br/", "code": "DOBROFALADELECORREDOR", "off": "15% OFF", "codeUntil": "2026-11-30",
-     "promos": [{"text": "Lançamento Hidrogel Tech: leve 3, pague 2", "until": null}]}
-  ],
-  "team": {"name": "Hope", "segment": "Assessoria de corrida", "img": "hope", "text": "Treino com a Hope desde outubro de 2026, com o coach Marcelo, rumo à Meia do Rio."},
-
-  "packs": [
-    {"name": "Stories", "body": "De 3 a 5 stories em um dia, com link ou cupom.", "for": "Primeiro teste com a marca"},
-    {"name": "Reels", "body": "1 Reels no feed, versão no TikTok e 3 stories de apoio.", "for": "Lançamento de produto"},
-    {"name": "Jornada", "body": "Uma entrega por mês até a meia maratona, dentro da série da jornada.", "for": "Tênis, roupa, relógio, suplemento"},
-    {"name": "UGC", "body": "Vídeos e fotos para a marca usar nas próprias redes, anúncios e site.", "for": "Conteúdo para anúncio"}
-  ],
-
-  "races": [
-    {"date": "2026-11-08", "name": "Hoka Speed Run Rio", "distance": "15K", "status": "feita", "result": "Lesão no joelho no km 9. Fechei 14,4 km no Strava."},
-    {"date": "2026-12-06", "name": "Circuito das Estações · Verão", "distance": "10K", "status": "inscrito", "result": ""},
-    {"date": "2026-12-31", "name": "Vera Cruz", "distance": "15K", "status": "a confirmar", "result": "Depende da recuperação do joelho."},
-    {"date": "2027-05", "name": "Meia Maratona do Rio", "distance": "21K", "status": "meta", "result": "A prova do ano. Inscrição a confirmar."},
-    {"date": "2027-11", "name": "Hoka Speed Run Rio (Roca)", "distance": "30K", "status": "inscrito", "result": "Comprei na pré-venda pra voltar onde me machuquei."}
-  ],
-  "prs": [["5K", "28:21"], ["7,5K", "45:42"], ["10K", "59:13"], ["15K", "1:33:38"], ["21K", "em breve"]],
-
-  "milestones": [
-    {"when": "Antes", "title": "120 kg e fumante", "text": "O ponto de partida. Nada de corrida, nada de rotina de treino.", "img": ""},
-    {"when": "Abr 2026", "title": "Primeiro treino de corrida", "text": "Comecei no fim de abril, sem saber o que era pace.", "img": ""},
-    {"when": "2026", "title": "Primeiro 10K, no meu aniversário", "text": "Escolhi a data de propósito.", "img": "vermelho"},
-    {"when": "Ago 2026", "title": "Primeira parceria: Hound Running", "text": "O Fala do Fit Check com a Hound abriu a porta para as marcas.", "img": "fitcheck"},
-    {"when": "Out 2026", "title": "Viggi e Dobro chegam", "text": "Novas parcerias. E venci o concurso de lançamento da Dobro com o Treino em DOBRO.", "img": ""},
-    {"when": "Out 2026", "title": "Recordes no 5K e no 15K", "text": "28:21 nos 5 km e 1:33:38 nos 15 km. Entrei na assessoria Hope.", "img": "chegada"},
-    {"when": "27 Out 2026", "title": "Sorteio que alcançou 65 mil pessoas", "text": "Dois kits do Circuito das Estações, 5.991 comentários e +473 seguidores.", "img": "bracos"},
-    {"when": "06 Nov 2026", "title": "2.000 seguidores", "text": "Um mês e pouco depois de virar FALA DELE CORREDOR.", "img": "marco-2000"},
-    {"when": "08 Nov 2026", "title": "A lesão na Hoka Speed Run", "text": "O joelho travou no km 9. Começou o Diário do 21: recuperação contada sem filtro.", "img": "chuva"},
-    {"when": "Mai 2027", "title": "Meia Maratona do Rio", "text": "A primeira meia. O próximo marco.", "img": "", "next": true}
+  "cities": [
+   [
+    "Rio de Janeiro",
+    49.6
+   ],
+   [
+    "Niterói",
+    5.9
+   ],
+   [
+    "São Paulo",
+    5.4
+   ],
+   [
+    "São Gonçalo",
+    2.4
+   ]
   ]
+ },
+ "posts": [
+  {
+   "img": "post-sorteio",
+   "type": "Carrossel",
+   "date": "27/10",
+   "title": "Sorteio Circuito das Estações",
+   "big": "65 mil",
+   "bigLabel": "pessoas alcançadas",
+   "note": "5.991 comentários, 271 compartilhamentos e +473 seguidores com um único post.",
+   "url": "https://www.instagram.com/faladelecorredor/p/DfAE44mkXru/"
+  },
+  {
+   "img": "post-5k",
+   "type": "Carrossel",
+   "date": "23/10",
+   "title": "Quão lento é um 5K de 30 minutos?",
+   "big": "19,5 mil",
+   "bigLabel": "visualizações",
+   "note": "12,4 mil contas alcançadas, 57 compartilhamentos e 35 salvamentos.",
+   "url": "https://www.instagram.com/faladelecorredor/p/De18QMUEY2A/"
+  },
+  {
+   "img": "post-ding",
+   "type": "Reels",
+   "date": "23/10",
+   "title": "Quando estiver tendo um dia ruim",
+   "big": "2,8 mil",
+   "bigLabel": "visualizações",
+   "note": "88 curtidas e 17 compartilhamentos.",
+   "url": "https://www.instagram.com/faladelecorredor/reel/De2Dq_6JPE1/"
+  },
+  {
+   "img": "post-veem",
+   "type": "Carrossel",
+   "date": "22/10",
+   "title": "Como meu treinador me vê",
+   "big": "2,4 mil",
+   "bigLabel": "visualizações",
+   "note": "Humor de identificação: 84 curtidas.",
+   "url": "https://www.instagram.com/faladelecorredor/p/DezZdJNEYIi/"
+  },
+  {
+   "img": "post-2mil",
+   "type": "Carrossel",
+   "date": "06/11",
+   "title": "Fala dos 2.000",
+   "big": "1,5 mil",
+   "bigLabel": "visualizações",
+   "note": "16 comentários de parabéns.",
+   "url": "https://www.instagram.com/faladelecorredor/p/DfZ7U-ikXDC/"
+  },
+  {
+   "img": "post-racereport",
+   "type": "Reels",
+   "date": "10/11",
+   "title": "Race report Hoka Speed Run",
+   "big": "759",
+   "bigLabel": "visualizações",
+   "note": "Relato sincero da lesão no km 9.",
+   "url": "https://www.instagram.com/faladelecorredor/reel/DfkH-b0hhRS/"
+  }
+ ],
+ "partnerPosts": [
+  {
+   "brand": "Hound Running",
+   "title": "Os 3 testes do meu boné",
+   "img": "partner-hound-3",
+   "type": "Reels",
+   "date": "20/10",
+   "note": "2,4 mil visualizações, 1,8 mil contas alcançadas e 14 comentários, com o cupom FALADELE.",
+   "url": "https://www.instagram.com/faladelecorredor/reel/DeuPIoERTfB/"
+  },
+  {
+   "brand": "Dobro",
+   "title": "O suspense do lançamento",
+   "img": "partner-dobro-2",
+   "type": "Carrossel",
+   "date": "28/10",
+   "note": "Teaser do Sport Whey Protein. 1,4 mil visualizações e 13 comentários com palpites.",
+   "url": "https://www.instagram.com/faladelecorredor/p/DfCs2iHkZYG/"
+  },
+  {
+   "brand": "Viggi",
+   "title": "Fiquei na dúvida, levei os 3",
+   "img": "partner-viggi-bf",
+   "type": "Reels",
+   "date": "11/11",
+   "note": "Black November: compre 2 leve 3 e o cupom FALADELECORREDOR. 674 visualizações em 2 dias.",
+   "url": "https://www.instagram.com/faladelecorredor/reel/DfmwRZBhBvX/"
+  },
+  {
+   "brand": "Hound Running",
+   "title": "Monta o kit comigo",
+   "img": "partner-hound-bf",
+   "type": "Carrossel",
+   "date": "12/11",
+   "note": "Black Friday com a conta aberta de 3 kits: leve 3 pague 2, mais 15% com FALADELE.",
+   "url": "https://www.instagram.com/faladelecorredor/p/DfpPO-UEWoX/"
+  }
+ ],
+ "brands": [
+  {
+   "name": "Hound Running",
+   "short": "HOUND",
+   "segment": "Vestuário e acessórios de corrida",
+   "img": "hound-corrida",
+   "url": "https://houndrunning.com.br/",
+   "code": "FALADELE",
+   "off": "15% OFF",
+   "promos": [],
+   "result": "R$ 10 mil em vendas pelo meu cupom até novembro.",
+   "logo": "hound"
+  },
+  {
+   "name": "Viggi",
+   "short": "VIGGI",
+   "segment": "Óculos de corrida e acessórios",
+   "img": "selfie-viggi",
+   "url": "https://viggibr.com.br/",
+   "code": "FALADELECORREDOR",
+   "off": "10% OFF",
+   "promos": [],
+   "logo": "viggi"
+  },
+  {
+   "name": "Dobro",
+   "short": "DOBRO",
+   "segment": "Suplementação: géis, creatina e sais",
+   "img": "dobro-pote",
+   "url": "https://soudobro.com.br/",
+   "code": "DOBROFALADELECORREDOR",
+   "off": "10% OFF",
+   "promos": [],
+   "logo": "dobro"
+  }
+ ],
+ "team": [
+  {
+   "name": "Hope",
+   "logo": "hope",
+   "segment": "Assessoria de corrida",
+   "img": "hope",
+   "url": "https://www.instagram.com/equipehopeperformance",
+   "text": "Treino com a Hope desde outubro de 2026, com o coach Marcelo, rumo à Meia do Rio."
+  },
+  {
+   "name": "Levitare",
+   "logo": "levitare",
+   "segment": "Pilates e fisioterapia",
+   "img": "",
+   "url": "https://www.instagram.com/levitarepilatesefisio",
+   "text": "Onde faço Pilates e fisioterapia na recuperação do joelho.",
+   "perks": [
+    "5% OFF na sessão de fisioterapia",
+    "5% OFF na primeira mensalidade de Pilates"
+   ]
+  }
+ ],
+ "packs": [
+  {
+   "name": "Stories",
+   "body": "De 3 a 5 stories em um dia, com link ou cupom.",
+   "for": "Primeiro teste com a marca"
+  },
+  {
+   "name": "Reels",
+   "body": "1 Reels no feed, versão no TikTok e 3 stories de apoio.",
+   "for": "Lançamento de produto"
+  },
+  {
+   "name": "Jornada",
+   "body": "Uma entrega por mês até a meia maratona, dentro da série da jornada.",
+   "for": "Tênis, roupa, relógio, suplemento"
+  },
+  {
+   "name": "UGC",
+   "body": "Vídeos e fotos para a marca usar nas próprias redes, anúncios e site.",
+   "for": "Conteúdo para anúncio"
+  }
+ ],
+ "races": [
+  {
+   "date": "2026-11-08",
+   "name": "Hoka Speed Run Rio",
+   "distance": "15K",
+   "status": "feita",
+   "result": "Lesão no joelho no km 9. Fechei 14,4 km no Strava."
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Circuito das Estações · Verão",
+   "distance": "10K",
+   "status": "inscrito",
+   "result": ""
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Corrida de Vera Cruz",
+   "distance": "15K",
+   "status": "a confirmar",
+   "result": "Opcional. Longão festivo, se o joelho deixar."
+  },
+  {
+   "date": "2027-01-20",
+   "name": "Corrida de São Sebastião",
+   "distance": "10K",
+   "status": "a confirmar",
+   "result": "Teste de ritmo."
+  },
+  {
+   "date": "2027-03",
+   "name": "Um 10K plano",
+   "distance": "10K",
+   "status": "a confirmar",
+   "result": "Tentativa de recorde, abaixo de 59:13."
+  },
+  {
+   "date": "2027-04",
+   "name": "Prova de 15 a 18 km",
+   "distance": "15–18K",
+   "status": "a confirmar",
+   "result": "Ensaio geral para a meia."
+  },
+  {
+   "date": "2027-05-29",
+   "name": "Meia Maratona do Rio",
+   "distance": "21K",
+   "status": "meta",
+   "result": "Alvo nº 1. A primeira meia."
+  },
+  {
+   "date": "2027-07-25",
+   "name": "SP City",
+   "distance": "21K",
+   "status": "meta",
+   "result": "Alvo nº 2. Clima mais frio, chance de melhorar o tempo."
+  },
+  {
+   "date": "2027-08",
+   "name": "3ª meia (ex.: Meia Cidade Maravilhosa)",
+   "distance": "21K",
+   "status": "a confirmar",
+   "result": "Meia de volume, sem buscar tempo. Fim de agosto ou início de setembro."
+  },
+  {
+   "date": "2027-10",
+   "name": "4ª meia",
+   "distance": "21K",
+   "status": "a confirmar",
+   "result": "Longão especial antes dos 30 km."
+  },
+  {
+   "date": "2027-11-07",
+   "name": "30K da Roça",
+   "distance": "30K",
+   "status": "inscrito",
+   "result": "Alvo nº 3. Voltar onde me machuquei."
+  }
+ ],
+ "prs": [
+  [
+   "5K",
+   "28:21"
+  ],
+  [
+   "7,5K",
+   "45:42"
+  ],
+  [
+   "10K",
+   "59:13"
+  ],
+  [
+   "15K",
+   "1:33:38"
+  ],
+  [
+   "21K",
+   "em breve"
+  ]
+ ],
+ "milestones": [
+  {
+   "when": "Antes",
+   "title": "120 kg e fumante",
+   "text": "O ponto de partida. Nada de corrida, nada de rotina de treino.",
+   "img": ""
+  },
+  {
+   "when": "Mai 2026",
+   "title": "Primeiro treino de corrida",
+   "text": "O primeiro treino, sem saber o que era pace.",
+   "img": ""
+  },
+  {
+   "when": "Jul 2026",
+   "title": "Primeiro 10K, no meu aniversário",
+   "text": "Na ASICS Golden Run, no dia do meu aniversário. Escolhi a data de propósito.",
+   "img": "marco-10k"
+  },
+  {
+   "when": "Ago 2026",
+   "title": "Primeira parceria: Hound Running",
+   "text": "O Fala do Fit Check com a Hound abriu a porta para as marcas. Até novembro, R$ 10 mil em vendas pelo meu cupom.",
+   "img": "fitcheck"
+  },
+  {
+   "when": "Out 2026",
+   "title": "Viggi e Dobro chegam",
+   "text": "Novas parcerias. E venci o concurso de lançamento da Dobro com o Treino em DOBRO.",
+   "img": "dobro-pote"
+  },
+  {
+   "when": "Out 2026",
+   "title": "Recordes no 5K e no 15K",
+   "text": "28:21 nos 5 km e 1:33:38 nos 15 km. Entrei na assessoria Hope.",
+   "img": "chegada"
+  },
+  {
+   "when": "27 Out 2026",
+   "title": "Sorteio que alcançou 65 mil pessoas",
+   "text": "Dois kits do Circuito das Estações, 5.991 comentários e +473 seguidores.",
+   "img": "post-sorteio"
+  },
+  {
+   "when": "06 Nov 2026",
+   "title": "2.000 seguidores",
+   "text": "Um mês e pouco depois de virar FALA DELE CORREDOR.",
+   "img": "marco-2000"
+  },
+  {
+   "when": "08 Nov 2026",
+   "title": "A lesão na Hoka Speed Run",
+   "text": "O joelho travou no km 9. Começou o Diário do 21: recuperação contada sem filtro.",
+   "img": "chuva"
+  },
+  {
+   "when": "Mai 2027",
+   "title": "Meia Maratona do Rio",
+   "text": "A primeira meia. O próximo marco.",
+   "img": "",
+   "next": true
+  }
+ ],
+ "shoes": [
+  {
+   "brand": "ASICS",
+   "model": "Novablast 6",
+   "km": 60,
+   "role": "Treino do dia a dia",
+   "note": "Foi com ele o meu primeiro 10K.",
+   "img": "eq-novablast",
+   "url": "https://www.asics.com.br/1011c312-020/p"
+  },
+  {
+   "brand": "FILA",
+   "model": "Racer Carbon 3",
+   "km": 107,
+   "role": "Prova, com placa de carbono",
+   "note": "",
+   "img": "eq-racer",
+   "url": "https://www.fila.com.br/tenis-fila-racer-carbon-3-masculino-1372902/p"
+  },
+  {
+   "brand": "Li-Ning",
+   "model": "Red Hare 9 Ultra",
+   "km": 115,
+   "role": "Longão",
+   "note": "O que mais rodou até agora.",
+   "img": "",
+   "url": "https://www.corrabarato.com.br/produtos/red-hare-9-ultra"
+  },
+  {
+   "brand": "FILA",
+   "model": "Speedzone 2",
+   "km": 55,
+   "role": "Treino",
+   "note": "O meu é personalizado.",
+   "img": "eq-speedzone",
+   "url": "https://www.fila.com.br/tenis-fila-speedzone-2-masculino-1423549/p"
+  },
+  {
+   "brand": "ASICS",
+   "model": "Gel-Nimbus 27",
+   "km": 72,
+   "role": "Rodagem com amortecimento",
+   "note": "",
+   "img": "",
+   "url": "https://www.centauro.com.br/tenis-asics-gel-nimbus-27-masculino-m16cwm-mktp.html"
+  },
+  {
+   "brand": "New Balance",
+   "model": "SC Elite v5",
+   "km": null,
+   "role": "Prova, com placa de carbono",
+   "note": "",
+   "img": "",
+   "url": "https://www.newbalance.com.br/tenis-new-balance-fuelcell-supercomp-elite-v5-masculino-1347874/p"
+  },
+  {
+   "brand": "FILA",
+   "model": "Speedrocker Skyfoam",
+   "km": null,
+   "role": "Treino e prova",
+   "note": "",
+   "img": "",
+   "url": "https://www.fila.com.br/tenis-fila-speedrocker-skyfoam-masculino-1360738/p"
+  },
+  {
+   "brand": "ASICS",
+   "model": "Gel Excite 11",
+   "km": 4,
+   "role": "Caminhada e dia a dia",
+   "note": "",
+   "img": "",
+   "url": "https://www.asics.com.br/1011c200-400/p"
+  }
+ ],
+ "electronics": [],
+ "playlists": {
+  "training": [
+   {
+    "id": "6WuIaPPqNjA6Tgj7DdXgxd",
+    "name": "Longão",
+    "desc": "Ritmo constante: samba, pagode, rap e pop."
+   },
+   {
+    "id": "7CSP5LyojThdwtqniwDRuz",
+    "name": "Tiro",
+    "desc": "Energia pra acelerar: trap, funk e rap."
+   },
+   {
+    "id": "5BcKNFh6CFQzdKw4HXnpQm",
+    "name": "Regenerativo",
+    "desc": "Leve, pra soltar a perna ou caminhar na areia."
+   }
+  ],
+  "mine": [
+   {
+    "id": "06BI0retg07YJC6Ksg5khw",
+    "name": "SamPagoGinho"
+   },
+   {
+    "id": "6P2dOjsQBxCoC8MRA83sRd",
+    "name": "RelaxaGINho"
+   }
+  ]
+ },
+ "stravaEmbeds": [
+  "21155014994",
+  "21105082953",
+  "21044688344"
+ ]
 }

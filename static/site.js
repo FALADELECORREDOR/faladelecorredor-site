@@ -8,7 +8,7 @@
   // barra de promoções
   var P=window.PROMOS||[],i=0,el=document.getElementById('promo');
   if(el&&P.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    setInterval(function(){i=(i+1)%P.length;el.style.opacity=0;setTimeout(function(){el.innerHTML='';el.append(P[i].text+' ');var a=document.createElement('a');a.href=P[i].link;a.textContent=P[i].cta;el.append(a);el.style.opacity=1},300)},5000);
+    setInterval(function(){i=(i+1)%P.length;el.style.opacity=0;setTimeout(function(){el.innerHTML='';el.append(P[i].text+' ');var a=document.createElement('a');a.href=(window.PREF||"")+P[i].link;a.textContent=P[i].cta;el.append(a);el.style.opacity=1},300)},5000);
   }
   // setas dos trilhos
   document.querySelectorAll('[data-rail]').forEach(function(b){b.addEventListener('click',function(){var r=document.getElementById(b.dataset.rail);r.scrollBy({left:r.clientWidth*0.8*b.dataset.dir,behavior:'smooth'})})});
