@@ -302,3 +302,28 @@ body{background-image:url(img/textura-papel.png);background-size:320px}
 .coupon code{white-space:nowrap;overflow-wrap:normal;display:flex;align-items:center}
 .coupon code.long{font-size:clamp(13px,1.15vw,16px)}
 .coupon .off,.coupon .copy{flex:0 0 auto}
+
+/* ===== paleta do Design System: papel, tinta, brasa e mar ===== */
+:root{--ink:#181614;--paper:#f4f0e8;--mist:#eee8dc;--line:#d9d0c0;--muted:#675f55;--orange:#e8541e;--orange-ink:#b8400f;--mar:#2c4a78;--mar-2:#c9d3dc}
+body{background-color:var(--paper);color:var(--ink)}
+.hdr{background:var(--paper)}
+.promo{background:var(--mar);color:#f4f0e8}.promo a{color:#fff}
+.eyebrow{color:var(--mar)}
+.band .eyebrow,.hs-copy .eyebrow,.band-mar .eyebrow{color:var(--mar-2)}
+.nums b{color:var(--mar)}
+.band{background:var(--mar)}
+.band .btn.white{color:var(--mar)}
+.band-mar{background:var(--mar);color:var(--paper)}
+.band-mar .h2,.band-mar .h3{color:var(--paper)}
+.band-mar .muted{color:var(--mar-2)}
+.tag.inscrito{background:var(--mar);color:#fff}
+.tag.meta{background:var(--orange)}
+.ms .w{color:var(--orange-ink)}
+.tl::before,.ms::before{border-color:var(--mar)}
+.strava-btn{background:var(--orange);border-color:var(--orange)}
+.brand2,.sv-slot .act{background-color:#faf7f1;border-color:var(--line)}
+.prs>div{background:var(--mist)}
+.prs b{color:var(--mar)}
+.ftr{background:var(--ink)}
+.eq .km{color:var(--mar)}
+.coupon{background:#fff}

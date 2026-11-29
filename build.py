@@ -214,7 +214,7 @@ def playlist_sec():
         return f'<iframe title="Playlist {e(p["name"])} no Spotify" src="https://open.spotify.com/embed/playlist/{p["id"]}?utm_source=generator&theme=0" width="100%" height="{h}" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>'
     tr = ''.join(f'<div class="pl"><p class="eyebrow">{e(p["name"])}</p><p class="muted" style="margin:0 0 12px">{e(p["desc"])}</p>{emb(p)}</div>' for p in D['playlists']['training'])
     mine = ''.join(f'<div class="pl">{emb(p, 152)}</div>' for p in D['playlists']['mine'])
-    return f'''<section class="sec band-soft" id="playlist"><div class="wrap"><div class="sec-hd"><div><p class="eyebrow">Fala da playlist dele</p><h2 class="h2">O que toca no meu fone</h2></div></div>
+    return f'''<section class="sec band-mar" id="playlist"><div class="wrap"><div class="sec-hd"><div><p class="eyebrow">Fala da playlist dele</p><h2 class="h2">O que toca no meu fone</h2></div></div>
 <div class="pl-grid">{tr}</div><h3 class="h3" style="margin:40px 0 16px">Fora do treino</h3><div class="pl-grid two">{mine}</div></div></section>'''
 
 
