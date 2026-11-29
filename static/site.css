@@ -279,3 +279,18 @@ section[id]{scroll-margin-top:84px}
 .ig-ov b{font:800 30px/1 var(--display)}
 @media(max-width:760px){.ig-grid{grid-template-columns:repeat(2,1fr)}}
 .partner-tile img{aspect-ratio:21/9}@media(max-width:760px){.partner-tile img{aspect-ratio:4/5}}
+/* hero em faixas verticais */
+.hero-strip{position:relative;background:var(--ink);overflow:hidden}
+.hero-strip img{display:block;width:100%;height:min(88vh,900px);object-fit:cover;object-position:center 20%}
+.hero-strip::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,9,8,.72) 0%,rgba(10,9,8,.35) 38%,rgba(10,9,8,0) 60%),linear-gradient(0deg,rgba(10,9,8,.55) 0%,rgba(10,9,8,0) 45%);pointer-events:none}
+.hs-copy{position:absolute;left:0;bottom:0;z-index:2;padding:clamp(24px,5vw,72px) var(--gut);color:#fff;max-width:900px}
+.hs-copy .eyebrow{color:#f0e6dc}.hs-copy .display{color:#fff;margin:8px 0 14px}.hs-copy .display em{color:var(--orange);font-style:normal}
+.hs-copy .lead{color:#eee;max-width:52ch;margin:0 0 22px}.hs-copy .btns{justify-content:flex-start}
+@media(max-width:760px){.hero-strip img{height:auto;aspect-ratio:1080/1240}.hero-strip::after{background:linear-gradient(0deg,rgba(10,9,8,.6),rgba(10,9,8,0) 30%)}.hs-copy{position:relative;background:var(--ink);padding:24px var(--gut) 32px}}
+/* textura de papel da identidade */
+body{background-image:url(img/textura-papel.png);background-size:320px}
+.band-soft,.brand2,.eq .ph-txt{background-image:url(img/textura-papel.png);background-size:320px}
+.logo .mono{background:#111;color:#fff}
+.hero-strip img{height:auto;aspect-ratio:2560/1120}
+.hs-copy .display{font-size:clamp(44px,5.6vw,92px)}
+@media(max-width:760px){.hero-strip img{aspect-ratio:1080/1240}}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera o site estático do FALA DELE CORREDOR em dist/.
+"""Gera o site estático do FALA DELE, CORREDOR! em dist/.
 Uso: python3 build.py            -> dist/ (produção, Vercel)
      python3 build.py --preview  -> preview/ (para prévia em artifact: sem scripts externos)
 Conteúdo: data.json, strava.json e content/diario/*.md."""
@@ -30,7 +30,7 @@ def page(fname, title, desc, body, og='hero-desk'):
     nav = ''.join(f'<a href="{navh(h)}"{" aria-current=page" if h == fname else ""}>{t}</a>' for h, t in NAV)
     promos = json.dumps(D['promobar'], ensure_ascii=False)
     first = D['promobar'][0]
-    full_title = 'FALA DELE CORREDOR' if fname == 'index.html' else f'{title} · FALA DELE CORREDOR'
+    full_title = 'FALA DELE, CORREDOR!' if fname == 'index.html' else f'{title} · FALA DELE, CORREDOR!'
     ext = '' if PREVIEW else ('<script async src="https://www.tiktok.com/embed.js"></script><script async src="https://strava-embeds.com/embed.js"></script>' if fname == 'index.html' else '')
     footer_nav = ''.join(f'<a href="{navh(h)}">{t}</a>' for h, t in NAV)
     return f'''<!doctype html>
@@ -48,7 +48,7 @@ def page(fname, title, desc, body, og='hero-desk'):
 <a class="sr" href="#main">Pular para o conteúdo</a>
 <div class="promo" aria-live="polite"><p id="promo">{e(first['text'])} <a href="{pref}{first['link']}">{e(first['cta'])}</a></p></div>
 <header class="hdr"><div class="wrap">
-  <a class="logo" href="index.html" aria-label="FALA DELE CORREDOR, início"><span class="mono">FDC</span><span class="word">Fala dele<br><span>corredor</span></span></a>
+  <a class="logo" href="index.html" aria-label="FALA DELE, CORREDOR!, início"><span class="mono">FDC</span><span class="word">Fala dele,<br><span>corredor!</span></span></a>
   <nav class="nav" id="nav" aria-label="Principal">{nav}</nav>
   <a class="btn sm cta" href="marcas.html">Mídia kit</a>
   <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
@@ -59,7 +59,7 @@ def page(fname, title, desc, body, og='hero-desk'):
   <div><h4>Site</h4>{footer_nav}</div>
   <div><h4>Redes</h4><a href="{S['instagram']}" target="_blank" rel="noopener">Instagram</a><a href="{S['tiktok']}" target="_blank" rel="noopener">TikTok</a><a href="{S['strava']}" target="_blank" rel="noopener">Strava</a></div>
   <div><h4>Contato</h4><a href="mailto:{S['email']}">{S['email']}</a><a href="marcas.html">Quer ser meu parceiro?</a></div>
-  <div class="bottom"><span>© 2026 FALA DELE CORREDOR · Jorge Henrique</span><span>Posts com parceiros são publicidade.</span></div>
+  <div class="bottom"><span>© 2026 FALA DELE, CORREDOR! · Jorge Henrique</span><span>Posts com parceiros são publicidade.</span></div>
 </div></footer>
 <script>window.PROMOS={promos};window.PREF="{pref}";</script>
 <script src="site.js" defer></script>{ext}
@@ -140,17 +140,12 @@ def ext_a(url, inner, cls=''):
 
 
 def hero_mosaic():
-    tiles = [('h-vibra', 'Jorge vibrando com o punho erguido em prova', 'big'), ('h-golden', 'Jorge na ASICS Golden Run, seu primeiro 10K', ''),
-             ('h-chuva', 'Jorge correndo na chuva no pelotão', ''), ('h-hope', 'Jorge correndo na orla com a camisa da Hope', ''),
-             ('h-rua', 'Jorge correndo em prova de rua', 'hide-m'), ('h-orla', 'Jorge correndo na orla do Rio', 'hide-m'),
-             ('h-sorriso', 'Jorge sorrindo de óculos durante um treino', '')]
-    cells = ''.join(f'<div class="mz {c}">{img(n, a, eager=(i < 3))}</div>' for i, (n, a, c) in enumerate(tiles))
-    return f'''<section class="mosaic-wrap"><div class="mosaic">{cells}
-  <div class="mz-copy"><p class="eyebrow">Ex-120 kg · ex-fumante · Rio de Janeiro</p>
+    return f'''<section class="hero-strip"><picture><source media="(max-width:760px)" srcset="img/hero-strip-m.jpg"><img src="img/hero-strip.jpg" alt="Jorge correndo em seis provas e treinos diferentes, lado a lado" fetchpriority="high"></picture>
+  <div class="hs-copy"><p class="eyebrow">Ex-120 kg · ex-fumante · Rio de Janeiro</p>
   <h1 class="display">Amador pra amador.<br><em>Rumo aos 21K.</em></h1>
   <p class="lead">Sou o Jorge. Comecei a correr em maio de 2026 e conto a jornada inteira até a minha primeira meia maratona, em maio de 2027.</p>
   <div class="btns"><a class="btn white" href="#strava">Acompanhar a jornada</a><a class="btn ghost-w" href="marcas.html">Sou marca</a></div></div>
-</div></section>'''
+</section>'''
 
 
 def strava_sec():
@@ -243,7 +238,7 @@ def home():
     body = f'''{hero_mosaic()}
 <section class="wrap"><div class="nums">{nums}</div></section>
 {strava_sec()}{provas_sec()}{marcos_sec()}{parceiros_sec()}{equip_sec()}{playlist_sec()}{conteudo_sec()}{diario_sec()}'''
-    return page('index.html', 'Início', 'Jorge Henrique, ex-120 kg e ex-fumante, rumo à primeira meia maratona. Corrida amador pra amador no Rio de Janeiro.', body, og='h-vibra')
+    return page('index.html', 'Início', 'Jorge Henrique, ex-120 kg e ex-fumante, rumo à primeira meia maratona. Corrida amador pra amador no Rio de Janeiro.', body, og='hero-strip')
 
 
 def redirect(anchor):
@@ -282,7 +277,7 @@ def marcas():
 <section class="band" id="contato"><div class="wrap"><p class="eyebrow" style="color:#bdbdbd">Contato</p><h2 class="display">Bora correr<br>juntos?</h2>
 <div class="contact" style="margin-top:28px;color:var(--paper)"><span class="mail">{S["email"]}</span><button class="btn white copy-mail" data-code="{S["email"]}">Copiar e-mail</button></div></div></section>
 '''
-    return page('marcas.html', 'Para marcas', 'Mídia kit do FALA DELE CORREDOR: números, público, cases e formatos de parceria.', body, og='prova-rua')
+    return page('marcas.html', 'Para marcas', 'Mídia kit do FALA DELE, CORREDOR!: números, público, cases e formatos de parceria.', body, og='prova-rua')
 
 
 def diario():
@@ -290,7 +285,7 @@ def diario():
 <section class="wrap hero-copy" style="padding-block:56px 32px"><p class="eyebrow">Blog</p><h1 class="display">Diário</h1>
 <p class="sub lead">O que não cabe num post: treinos, provas, recuperação e bastidores.</p></section>
 <section class="wrap sec" style="padding-top:0"><div class="posts">{"".join(post_tile(p) for p in POSTS)}</div></section>'''
-    return page('diario.html', 'Diário', 'Diário do FALA DELE CORREDOR: treinos, provas e recuperação.', body, og='grupo')
+    return page('diario.html', 'Diário', 'Diário do FALA DELE, CORREDOR!: treinos, provas e recuperação.', body, og='grupo')
 
 
 def artigo(p):
