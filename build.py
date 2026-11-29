@@ -15,9 +15,9 @@ S = D['site']
 e = html.escape
 MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
 
-NAV = [('index.html#strava', 'Strava'), ('index.html#provas', 'Provas'), ('index.html#marcos', 'Marcos'),
+NAV = [('index.html#strava', 'Meu Strava'), ('index.html#provas', 'Provas'), ('index.html#marcos', 'Marcos'),
        ('index.html#parceiros', 'Parceiros'), ('index.html#equipamentos', 'Equipamentos'), ('index.html#playlist', 'Playlist'),
-       ('index.html#conteudo', 'Conteúdo'), ('index.html#diario', 'Diário'), ('marcas.html', 'Para marcas')]
+       ('index.html#conteudo', 'Conteúdo'), ('index.html#diario', 'Diário')]
 
 
 def img(name, alt, cls='', eager=False, sizes=''):
@@ -143,29 +143,28 @@ def hero_mosaic():
     return f'''<section class="hero-strip"><picture><source media="(max-width:760px)" srcset="img/hero-strip-m.jpg"><img src="img/hero-strip.jpg" alt="Jorge correndo em seis provas e treinos diferentes, lado a lado" fetchpriority="high"></picture>
   <div class="hs-copy"><p class="eyebrow">Ex-120 kg · ex-fumante · Rio de Janeiro</p>
   <h1 class="display">Amador pra amador.<br><em>Rumo aos 21K.</em></h1>
-  <p class="lead">Sou o Jorge. Comecei a correr em maio de 2026 e conto a jornada inteira até a minha primeira meia maratona, em maio de 2027.</p>
-  <div class="btns"><a class="btn white" href="#strava">Acompanhar a jornada</a><a class="btn ghost-w" href="marcas.html">Sou marca</a></div></div>
+  <p class="lead">Sou o Jorge. Comecei a correr em maio de 2026 e estou contando a minha jornada até realizar o meu sonho: me tornar meio-maratonista em 2027.</p>
+  <div class="btns"><a class="btn white" href="#strava">Acompanhar a jornada</a></div></div>
 </section>'''
 
 
 def strava_sec():
-    acts = {a['id']: a for a in STRAVA if 'id' in a}
     cards = ''
-    for aid in D['stravaEmbeds']:
-        a = acts.get(aid, {})
-        fb = f'<div class="act"><span class="ty">{e(a.get("type", "Treino"))}</span><span class="nm">{e(a.get("name", "Ver no Strava"))}</span><div class="st">{"".join(f"<div><b>{v}</b><span>{l}</span></div>" for v, l in ((a.get("dist"), "distância"), (a.get("time"), "tempo"), (a.get("pace"), "pace")) if v)}</div><a class="btn ghost sm" href="https://www.strava.com/activities/{aid}" target="_blank" rel="noopener">Abrir no Strava</a></div>'
-        cards += f'<div class="sv-slot"><div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="{aid}" data-style="standard" data-from-embed="false">{fb}</div></div>'
-    return f'''<section class="wrap sec" id="strava"><div class="sec-hd"><div><p class="eyebrow">Strava</p><h2 class="h2">Cada treino, com foto</h2></div>
+    for a in STRAVA[:6]:
+        st = ''.join(f'<div><b>{v}</b><span>{l}</span></div>' for v, l in ((a.get('dist'), 'distância'), (a.get('time'), 'tempo'), (a.get('pace'), 'pace')) if v)
+        cards += f'''<a class="act" href="https://www.strava.com/activities/{a["id"]}" target="_blank" rel="noopener"><span class="ty">{e(a["type"])} · {e(a["date"])}</span><span class="nm">{e(a["name"])}</span><div class="st">{st}</div>{f'<p class="muted" style="margin:0;font-size:14px">{e(a["desc"])}</p>' if a.get("desc") else ""}</a>'''
+    return f'''<section class="wrap sec" id="strava"><div class="sec-hd"><div><p class="eyebrow">Meu Strava</p><h2 class="h2">Fala dos treinos dele</h2></div>
 {ext_a(S["strava"], "Me segue no Strava", "btn strava-btn")}</div>
-<p class="muted" style="margin:-8px 0 24px;max-width:60ch">Subo todo treino no Strava, inclusive os de recuperação. Me segue lá e manda um kudo.</p>
+<p class="muted" style="margin:-8px 0 24px;max-width:60ch">Acompanhe os meus treinos: corrida, musculação, pilates, natação e caminhada. Tudo vai pro Strava.</p>
 <div class="sv-grid">{cards}</div></section>'''
 
 
 def provas_sec():
-    races = ''.join(f'<div class="race" data-date="{r["date"]}"><div class="d">{fmt_date(r["date"])}<br><span class="muted" style="font-size:.6em">{r["date"][:4]}</span></div><div class="n">{e(r["name"])}<span class="tag {r["status"].replace(" ", "-")}">{e(r["status"])}</span><small>{e(r["result"])}</small></div><div class="dist">{r["distance"]}</div></div>' for r in D['races'])
-    prs = ''.join(f'<div><b>{k}</b><span>{v}</span></div>' for k, v in D['prs'])
+    rr = [r for r in D['races'] if r['status'] in ('meta', 'inscrito') and r['date'] >= '2026-11-29']
+    races = ''.join(f'<div class="race" data-date="{r["date"]}"><div class="d">{fmt_date(r["date"])}<br><span class="muted" style="font-size:.6em">{r["date"][:4]}</span></div><div class="n">{e(r["name"])}<span class="tag {r["status"].replace(" ", "-")}">{e(r["status"])}</span><small>{e(r["result"])}</small></div><div class="dist">{r["distance"]}</div></div>' for r in rr)
+    prs = ''.join(f'<div><b>{k}</b><span>{v}</span>{f"<small>ritmo médio {p}</small>" if p else ""}</div>' for k, v, p in D['prs'])
     return f'''<section class="wrap sec" id="provas"><div class="sec-hd"><div><p class="eyebrow">Plano de provas</p><h2 class="h2">Rumo aos 21K</h2></div></div>
-<p class="muted" style="margin:-8px 0 24px;max-width:62ch">Três provas-alvo em 2027: a Meia do Rio em maio, a SP City em julho e os 30K da Roça em novembro. As outras são treino, e tudo anda junto com o joelho.</p>
+<p class="muted" style="margin:-8px 0 24px;max-width:62ch">Acompanhe o meu planejamento: as provas em que já estou inscrito e as metas confirmadas para 2027.</p>
 <div class="races">{races}</div>
 <h3 class="h3" style="margin:48px 0 16px">Recordes pessoais</h3><div class="prs">{prs}</div></section>'''
 
@@ -193,18 +192,13 @@ def parceiros_sec():
 
 
 def equip_sec():
-    def card(s):
-        km = f'<span class="km">{s["km"]} km rodados</span>' if s.get('km') else '<span class="km">novo na rotação</span>'
-        ph = f'<div class="ph">{img(s["img"], s["brand"] + " " + s["model"])}</div>' if s.get('img') else f'<div class="ph ph-txt"><span>{e(s["brand"])}</span></div>'
-        return f'''<a class="card eq" href="{s["url"]}" target="_blank" rel="noopener">{ph}<div class="meta"><div class="kicker">{e(s["brand"])} · {e(s["role"])}</div>
-<div class="t">{e(s["model"])}</div>{km}{f'<div class="muted">{e(s["note"])}</div>' if s.get("note") else ""}</div></a>'''
-    elec = ''
-    if D.get('electronics'):
-        elec = '<h3 class="h3" style="margin:40px 0 16px">Relógio e cinta</h3><div class="rail">' + ''.join(card(x) for x in D['electronics']) + '</div>'
-    return f'''<section class="wrap sec" id="equipamentos"><div class="sec-hd"><div><p class="eyebrow">Fala dos tênis dele</p><h2 class="h2">Equipamentos</h2></div>
-<div class="arrows"><button data-rail="r-eq" data-dir="-1" aria-label="Anterior">&#8592;</button><button data-rail="r-eq" data-dir="1" aria-label="Próximo">&#8594;</button></div></div>
-<p class="muted" style="margin:-8px 0 24px;max-width:60ch">A minha rotação de tênis, com os quilômetros que cada um já rodou no Strava.</p>
-<div class="rail" id="r-eq">{"".join(card(s) for s in D["shoes"])}</div>{elec}</section>'''
+    def card(x):
+        km = f'<span class="km">{x["km"]} km no Strava</span>' if x.get('km') else ''
+        return f'''<a class="eq2" href="{x["url"]}" target="_blank" rel="noopener"><div class="ph">{img(x["img"], x["brand"] + " " + x["model"])}</div>
+<span class="brandname">{e(x["brand"])}</span><span class="t">{e(x["model"])}</span>{km}</a>'''
+    return f'''<section class="wrap sec" id="equipamentos"><div class="sec-hd"><div><p class="eyebrow">Fala dos equipamentos dele</p><h2 class="h2">Equipamentos</h2></div></div>
+<h3 class="h3" style="margin:0 0 16px">Tênis</h3><div class="eq-grid">{"".join(card(x) for x in D["shoes"])}</div>
+<h3 class="h3" style="margin:40px 0 16px">Relógio, cinta e fone</h3><div class="eq-grid">{"".join(card(x) for x in D["electronics"])}</div></section>'''
 
 
 def playlist_sec():
@@ -221,16 +215,18 @@ def playlist_sec():
 def conteudo_sec():
     ig = ''.join(f'''<a class="ig-tile" href="{p["url"]}" target="_blank" rel="noopener">{img(p["img"], p["title"])}<span class="ig-ov">{f"<b>{e(p[chr(98)+chr(105)+chr(103)])}</b>{e(p[chr(98)+chr(105)+chr(103)+chr(76)+chr(97)+chr(98)+chr(101)+chr(108)])}" if p.get("big") else "<b>"+e(p.get("brand",""))+"</b>"+e(p["title"])}</span></a>''' for p in D['posts'] + D['partnerPosts'][:2])
     tiktok = f'<blockquote class="tiktok-embed" cite="{S["tiktok"]}" data-unique-id="faladelecorredor" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="{S["tiktok"]}">@faladelecorredor no TikTok</a></section></blockquote>'
-    return f'''<section class="wrap sec" id="conteudo"><div class="sec-hd"><div><p class="eyebrow">Instagram e TikTok</p><h2 class="h2">Conteúdo</h2></div>
-{ext_a(S["instagram"], "Seguir no Instagram", "btn ghost sm")}</div>
+    return f'''<section class="wrap sec" id="conteudo"><div class="sec-hd"><div><h2 class="h2">Conteúdo</h2></div></div>
+<div class="sec-hd"><h3 class="h3">Instagram</h3>{ext_a(S["instagram"], "Seguir no Instagram", "btn ghost sm")}</div>
 <div class="ig-grid">{ig}</div>
 <div class="sec-hd" style="margin-top:56px"><h3 class="h3">TikTok</h3>{ext_a(S["tiktok"], "Seguir no TikTok", "btn ghost sm")}</div>{tiktok}</section>'''
 
 
 def diario_sec():
-    ep = [p for p in POSTS if 'ep01' in p['slug']][0]
-    return f'''<section class="band" id="diario"><div class="wrap"><p class="eyebrow" style="color:#bdbdbd">Diário do 21</p><h2 class="display">Corri 0 km<br>e treinei todo dia</h2><p style="max-width:52ch;margin:20px auto 28px;color:#cfcfcf">A recuperação da lesão, semana a semana, até a Meia do Rio.</p><a class="btn white" href="{ep['slug']}.html">Ler o episódio 1</a></div></section>
-<section class="wrap sec"><div class="sec-hd"><h2 class="h3">Do diário</h2></div><div class="posts">{"".join(post_tile(p) for p in POSTS[:3])}</div></section>'''
+    eps = ''.join(f'''<a class="ep" href="{x["url"]}" target="_blank" rel="noopener">{img(x["img"], x["title"])}<span class="ep-t"><small>{e(x["date"])} · Reels</small>{e(x["title"])}</span></a>''' for x in D['diaryEps'])
+    arts = ''.join(f'''<a class="ep" href="{p["slug"]}.html">{img(p["cover"], p["title"])}<span class="ep-t"><small>{fmt_date(p["date"])} · no site</small>{e(p["title"])}</span></a>''' for p in POSTS if 'diario-do-21' in p['slug'])
+    return f'''<section class="band-mar sec" id="diario"><div class="wrap"><div class="sec-hd"><div><p class="eyebrow">Diário do 21</p><h2 class="h2">A recuperação, semana a semana</h2></div>
+{ext_a(S["instagram"], "Ver todos no Instagram", "btn white sm")}</div>
+<div class="ep-grid">{eps}{arts}</div></div></section>'''
 
 
 def home():

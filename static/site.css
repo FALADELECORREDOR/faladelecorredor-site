@@ -327,3 +327,32 @@ body{background-color:var(--paper);color:var(--ink)}
 .ftr{background:var(--ink)}
 .eq .km{color:var(--mar)}
 .coupon{background:#fff}
+/* v3 ajustes */
+.sv-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+a.act{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:12px;padding:18px;background:#faf7f1;color:var(--ink);text-decoration:none;transition:border-color .2s}
+a.act:hover{border-color:var(--mar)}
+a.act .ty{font:700 12px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--orange-ink)}
+a.act .nm{font-weight:600}
+a.act .st{display:flex;gap:18px}
+a.act .st b{display:block;font:800 22px/1 var(--display)}
+a.act .st span{font-size:12px;color:var(--muted)}
+.prs small{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+.eq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+a.eq2{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;background:#faf7f1}
+a.eq2 .ph{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:8px;overflow:hidden}
+a.eq2 .ph img{width:88%;height:88%;object-fit:contain;mix-blend-mode:multiply}
+a.eq2 .brandname{margin-top:8px;font:800 15px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--mar)}
+a.eq2 .t{font-weight:600;font-size:15px;line-height:1.25}
+a.eq2 .km{font-size:13px;color:var(--orange-ink);font-weight:600}
+.ep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+a.ep{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border-radius:10px;color:#fff;text-decoration:none}
+a.ep img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+a.ep:hover img{transform:scale(1.04)}
+.ep-t{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(10,9,8,.8),rgba(10,9,8,0));font:800 24px/1.05 var(--display);text-transform:uppercase}
+.ep-t small{display:block;font:600 12px/1 var(--body);letter-spacing:.04em;text-transform:none;color:var(--mar-2);margin-bottom:6px}
+.band-mar .btn.white{color:var(--mar)}
+.brand2 .coupon code.long{font-size:13px;letter-spacing:0}
+.brand2 .coupon .copy{padding-inline:10px}
+.brand2 .coupon .off{padding-inline:10px}
+.tiktok-embed{max-width:100%!important;width:100%}
+#conteudo .tiktok-wrap{width:100%;min-height:780px}

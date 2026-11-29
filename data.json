@@ -259,7 +259,13 @@
    "segment": "Assessoria de corrida",
    "img": "hope",
    "url": "https://www.instagram.com/equipehopeperformance",
-   "text": ""
+   "text": "",
+   "perks": [
+    "Treinamentos personalizados",
+    "App integrado a relógios com GPS",
+    "Acompanhamento próximo",
+    "Preparação física e técnica"
+   ]
   },
   {
    "name": "Levitare",
@@ -267,7 +273,7 @@
    "segment": "Pilates e fisioterapia",
    "img": "",
    "url": "https://www.instagram.com/levitarepilatesefisio",
-   "text": "Onde faço Pilates e fisioterapia na recuperação do joelho.",
+   "text": "Fale que veio pelo FALA DELE, CORREDOR! e ganhe os descontos:",
    "perks": [
     "5% OFF na sessão de fisioterapia",
     "5% OFF na primeira mensalidade de Pilates"
@@ -378,23 +384,28 @@
  "prs": [
   [
    "5K",
-   "28:21"
+   "28:21",
+   "5:40/km"
   ],
   [
    "7,5K",
-   "45:42"
+   "45:42",
+   "6:06/km"
   ],
   [
    "10K",
-   "59:13"
+   "59:13",
+   "5:55/km"
   ],
   [
    "15K",
-   "1:33:38"
+   "1:33:38",
+   "6:15/km"
   ],
   [
    "21K",
-   "em breve"
+   "em breve",
+   ""
   ]
  ],
  "milestones": [
@@ -468,8 +479,6 @@
    "brand": "ASICS",
    "model": "Novablast 6",
    "km": 60,
-   "role": "Treino do dia a dia",
-   "note": "Foi com ele o meu primeiro 10K.",
    "img": "eq-novablast",
    "url": "https://www.asics.com.br/1011c312-020/p"
   },
@@ -477,8 +486,6 @@
    "brand": "FILA",
    "model": "Racer Carbon 3",
    "km": 107,
-   "role": "Prova, com placa de carbono",
-   "note": "",
    "img": "eq-racer",
    "url": "https://www.fila.com.br/tenis-fila-racer-carbon-3-masculino-1372902/p"
   },
@@ -486,17 +493,13 @@
    "brand": "Li-Ning",
    "model": "Red Hare 9 Ultra",
    "km": 115,
-   "role": "Longão",
-   "note": "O que mais rodou até agora.",
-   "img": "",
+   "img": "eq-redhare",
    "url": "https://www.corrabarato.com.br/produtos/red-hare-9-ultra"
   },
   {
    "brand": "FILA",
    "model": "Speedzone 2",
    "km": 55,
-   "role": "Treino",
-   "note": "O meu é personalizado.",
    "img": "eq-speedzone",
    "url": "https://www.fila.com.br/tenis-fila-speedzone-2-masculino-1423549/p"
   },
@@ -504,40 +507,51 @@
    "brand": "ASICS",
    "model": "Gel-Nimbus 27",
    "km": 72,
-   "role": "Rodagem com amortecimento",
-   "note": "",
-   "img": "",
+   "img": "eq-nimbus",
    "url": "https://www.centauro.com.br/tenis-asics-gel-nimbus-27-masculino-m16cwm-mktp.html"
   },
   {
    "brand": "New Balance",
    "model": "SC Elite v5",
    "km": null,
-   "role": "Prova, com placa de carbono",
-   "note": "",
-   "img": "",
+   "img": "eq-scelite",
    "url": "https://www.newbalance.com.br/tenis-new-balance-fuelcell-supercomp-elite-v5-masculino-1347874/p"
   },
   {
    "brand": "FILA",
    "model": "Speedrocker Skyfoam",
    "km": null,
-   "role": "Treino e prova",
-   "note": "",
-   "img": "",
+   "img": "eq-speedrocker",
    "url": "https://www.fila.com.br/tenis-fila-speedrocker-skyfoam-masculino-1360738/p"
   },
   {
    "brand": "ASICS",
-   "model": "Gel Excite 11",
+   "model": "Gel-Excite 11",
    "km": 4,
-   "role": "Caminhada e dia a dia",
-   "note": "",
-   "img": "",
+   "img": "eq-excite",
    "url": "https://www.asics.com.br/1011c200-400/p"
   }
  ],
- "electronics": [],
+ "electronics": [
+  {
+   "brand": "Amazfit",
+   "model": "Active Max",
+   "img": "eq-activemax",
+   "url": "https://us.amazfit.com/products/active-max"
+  },
+  {
+   "brand": "Coospo",
+   "model": "HW9 braçadeira cardíaca",
+   "img": "eq-coospo",
+   "url": "https://coospo.com/products/hw9-armband-heart-rate-monitor"
+  },
+  {
+   "brand": "Amazfit",
+   "model": "Up · fone open-ear",
+   "img": "eq-amazfitup",
+   "url": "https://us.amazfit.com/products/amazfit-up"
+  }
+ ],
  "playlists": {
   "training": [
    {
@@ -571,5 +585,19 @@
   "21155014994",
   "21105082953",
   "21044688344"
+ ],
+ "diaryEps": [
+  {
+   "title": "20 dias de lesão",
+   "date": "28 nov",
+   "img": "d21-areia",
+   "url": "https://www.instagram.com/faladelecorredor/reel/DgSivn-RUco/"
+  },
+  {
+   "title": "15 dias sem correr",
+   "date": "24 nov",
+   "img": "d21-15dias",
+   "url": "https://www.instagram.com/faladelecorredor/reel/DgI-oWuh_5D/"
+  }
  ]
 }
