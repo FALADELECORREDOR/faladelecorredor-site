@@ -568,9 +568,23 @@
     "id": "5BcKNFh6CFQzdKw4HXnpQm",
     "name": "Regenerativo",
     "desc": "Leve, pra soltar a perna ou caminhar na areia."
+   },
+   {
+    "id": "6TldtZ0dQZecY2PoWfTZ5M",
+    "name": "Fartlek Rock",
+    "desc": "Rock pesado no tiro, médio no trote."
+   },
+   {
+    "id": "76GPNSmSu43iqt6MKf6AAI",
+    "name": "Academia",
+    "desc": "Hits nacionais e gringos pra puxar ferro."
    }
   ],
   "mine": [
+   {
+    "id": "59NaDLjqvapM1SD55Rq2C5",
+    "name": "Com a Amora"
+   },
    {
     "id": "06BI0retg07YJC6Ksg5khw",
     "name": "SamPagoGinho"
