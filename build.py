@@ -119,7 +119,7 @@ def post_tile(p):
 
 def coupon(b):
     until = f' data-until="{b["codeUntil"]}"' if b.get('codeUntil') else ''
-    return f'<div class="coupon"{until}><code{" class=long" if len(b["code"])>16 else ""}>{e(b["code"])}</code><span class="off">{e(b["off"])}</span><button class="copy" data-code="{e(b["code"])}">Copiar</button></div>'
+    return f'<div class="coupon"{until}><code{" class=long" if len(b["code"])>14 else ""}>{e(b["code"])}</code><span class="off">{e(b["off"])}</span><button class="copy" data-code="{e(b["code"])}">Copiar</button></div>'
 
 
 def promo_pills(b):
@@ -171,7 +171,7 @@ def provas_sec():
 
 
 def marcos_sec():
-    items = ''.join(f'<div class="ms{" next" if m.get("next") else ""}"><div><div class="w">{e(m["when"])}</div><h3>{e(m["title"])}</h3><p>{e(m["text"])}</p></div>{img(m["img"], m["title"]) if m["img"] else "<span></span>"}</div>' for m in D['milestones'])
+    items = ''.join(f'<div class="ms{" next" if m.get("next") else ""}"><div><div class="w">{e(m["when"])}</div><h3>{e(m["title"])}</h3><p>{e(m["text"])}</p></div>{('<div class="ms-pair">' + ''.join(img(x, m["title"]) for x in m["img"]) + '</div>') if isinstance(m["img"], list) else (img(m["img"], m["title"]) if m["img"] else "<span></span>")}</div>' for m in D['milestones'])
     return f'''<section class="sec band-soft" id="marcos"><div class="wrap"><div class="sec-hd"><div><p class="eyebrow">De 120 kg à primeira meia</p><h2 class="h2">Marcos</h2></div></div>
 <div class="tl">{items}</div></div></section>'''
 
@@ -183,7 +183,7 @@ def parceiros_sec():
     for t in D['team']:
         perks = ''.join(f'<li>{e(p)}</li>' for p in t.get('perks', []))
         care += f'''<article class="brand2">{ext_a(t["url"], logo(t["logo"]), "b-logo")}<p class="muted" style="margin:0">{e(t["segment"])}</p>
-<p style="margin:0">{e(t["text"])}</p>{f'<ul class="perks">{perks}</ul>' if perks else ''}{ext_a(t["url"], "Conhecer a " + e(t["name"]), "btn ghost")}</article>'''
+{f'<p style="margin:0">{e(t["text"])}</p>' if t["text"] else ''}{f'<ul class="perks">{perks}</ul>' if perks else ''}{ext_a(t["url"], "Conhecer a " + e(t["name"]), "btn ghost")}</article>'''
     return f'''<section class="wrap sec" id="parceiros"><div class="sec-hd"><div><p class="eyebrow">Parceiros e cupons</p><h2 class="h2">Se for comprar,<br>usa meu cupom</h2></div></div>
 <p class="muted" style="margin:-8px 0 24px;max-width:60ch">Marcas que eu uso de verdade. O cupom vale direto no site de cada uma, que abre numa nova aba.</p>
 <div class="brand-grid2">{cards}</div>

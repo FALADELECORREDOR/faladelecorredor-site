@@ -232,7 +232,7 @@
   {
    "name": "Viggi",
    "short": "VIGGI",
-   "segment": "Óculos de corrida e acessórios",
+   "segment": "Óculos e acessórios",
    "img": "selfie-viggi",
    "url": "https://viggibr.com.br/",
    "code": "FALADELECORREDOR",
@@ -243,9 +243,9 @@
   {
    "name": "Dobro",
    "short": "DOBRO",
-   "segment": "Suplementação: géis, creatina e sais",
+   "segment": "Suplementação: géis, creatina, whey, sais...",
    "img": "dobro-pote",
-   "url": "https://soudobro.com.br/",
+   "url": "https://soudobro.com.br/?utm_source=creators&utm_medium=DOBROFALADELECORREDOR&utm_campaign=dobro",
    "code": "DOBROFALADELECORREDOR",
    "off": "10% OFF",
    "promos": [],
@@ -259,7 +259,7 @@
    "segment": "Assessoria de corrida",
    "img": "hope",
    "url": "https://www.instagram.com/equipehopeperformance",
-   "text": "Treino com a Hope desde outubro de 2026, com o coach Marcelo, rumo à Meia do Rio."
+   "text": ""
   },
   {
    "name": "Levitare",
@@ -402,7 +402,7 @@
    "when": "Antes",
    "title": "120 kg e fumante",
    "text": "O ponto de partida. Nada de corrida, nada de rotina de treino.",
-   "img": ""
+   "img": "marco-antes"
   },
   {
    "when": "Mai 2026",
@@ -426,7 +426,10 @@
    "when": "Out 2026",
    "title": "Viggi e Dobro chegam",
    "text": "Novas parcerias. E venci o concurso de lançamento da Dobro com o Treino em DOBRO.",
-   "img": "dobro-pote"
+   "img": [
+    "marco-viggi",
+    "marco-dobro"
+   ]
   },
   {
    "when": "Out 2026",
@@ -454,8 +457,8 @@
   },
   {
    "when": "Mai 2027",
-   "title": "Meia Maratona do Rio",
-   "text": "A primeira meia. O próximo marco.",
+   "title": "O sonho: a Meia Maratona do Rio",
+   "text": "A primeira meia, em maio de 2027. O sonho que começou lá nos 120 kg.",
    "img": "",
    "next": true
   }
