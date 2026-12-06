@@ -237,6 +237,9 @@ def home():
     return page('index.html', 'Início', 'Jorge Henrique, ex-120 kg e ex-fumante, rumo à primeira meia maratona. Corrida amador pra amador no Rio de Janeiro.', body, og='hero-strip')
 
 
+exec(open(os.path.join(ROOT, 'visual.py'), encoding='utf-8').read())
+
+
 def redirect(anchor):
     return f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/#{anchor}"><link rel="canonical" href="{S["url"]}/#{anchor}"><a href="/#{anchor}">Continuar</a>'
 
@@ -297,7 +300,7 @@ def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(ROOT, 'static'), OUT)
-    pages = {'index.html': home(), 'marcas.html': marcas(), 'diario.html': diario()}
+    pages = {'index.html': home_v(), 'marcas.html': marcas(), 'diario.html': diario()}
     for old, anc in (('parceiros.html', 'parceiros'), ('provas.html', 'provas'), ('marcos.html', 'marcos'), ('conteudo.html', 'conteudo')):
         open(os.path.join(OUT, old), 'w', encoding='utf-8').write(redirect(anc))
     for p in POSTS:

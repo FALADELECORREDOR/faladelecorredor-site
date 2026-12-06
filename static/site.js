@@ -22,3 +22,16 @@
   var now=new Date();
   document.querySelectorAll('[data-until]').forEach(function(n){var u=new Date(n.dataset.until+'T23:59:59-03:00');if(now>u)n.hidden=true});
 })();
+(function(){
+  // aparecer ao rolar
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.25});
+  document.querySelectorAll('.reveal').forEach(function(n){io.observe(n)});
+  // marcos: rolagem vertical vira horizontal
+  var sec=document.querySelector('.v-marcos');if(!sec)return;
+  var pin=sec.querySelector('.pin'),tr=sec.querySelector('.mk-track'),inn=sec.querySelector('.pin-in');
+  function size(){if(innerWidth<=760){pin.style.height='';tr.style.transform='';return}
+    var dist=tr.offsetLeft+tr.scrollWidth-innerWidth+60;
+    pin.style.height=(innerHeight+Math.max(dist,0))+'px';sec.dataset.dist=Math.max(dist,0)}
+  function move(){if(innerWidth<=760)return;var r=pin.getBoundingClientRect(),d=+sec.dataset.dist||0;var p=Math.min(Math.max(-r.top,0),d);tr.style.transform='translateX('+(-p)+'px)'}
+  size();addEventListener('resize',function(){size();move()});addEventListener('scroll',move,{passive:true});addEventListener('load',function(){size();move()});
+})();
