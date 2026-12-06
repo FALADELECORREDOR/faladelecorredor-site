@@ -9,9 +9,9 @@ ICON = {
 
 def links_page():
     soc = (f'<a class="ic" href="{S["instagram"]}" target="_blank" rel="noopener" aria-label="Instagram">{ICON["ig"]}</a>'
-           f'<a class="ic img" href="{S["tiktok"]}" target="_blank" rel="noopener" aria-label="TikTok"><img src="img/ic-tiktok.png" alt=""></a>'
-           f'<a class="ic sv" href="{S["strava"]}" target="_blank" rel="noopener" aria-label="Strava"><img src="img/ic-strava.png" alt=""><img class="w" src="img/ic-strava-word.png" alt="Strava"></a>'
-           f'<a class="ic" href="mailto:{S["email"]}" aria-label="E-mail">{ICON["em"]}</a>')
+           f'<a class="ic tt" href="{S["tiktok"]}" target="_blank" rel="noopener" aria-label="TikTok"><img src="img/ic-tiktok.png" alt=""></a>'
+           f'<a class="ic" href="mailto:{S["email"]}" aria-label="E-mail">{ICON["em"]}</a>'
+           f'<a class="ic sv" href="{S["strava"]}" target="_blank" rel="noopener" aria-label="Strava"><img src="img/ic-strava.png" alt=""><img class="w" src="img/ic-strava-word.png" alt="Strava"></a>')
     DESC = {'Viggi': 'Óculos com lente polarizada UV400', 'Hound Running': 'Camisetas, regatas e shorts de corrida', 'Dobro': 'Suplementação esportiva à base de plantas'}
     cup = ''
     for b in sorted(D['brands'], key=lambda b: ['Viggi', 'Hound Running', 'Dobro'].index(b['name'])):
@@ -30,6 +30,7 @@ def links_page():
         c = covers.get(p['name'])
         art = img(c, 'Capa da playlist ' + p['name']) if c else f'<div class="lk-cv c{i % 3}">{e(p["name"])}</div>'
         pls += f'<a class="lk-pl" href="https://open.spotify.com/playlist/{p["id"]}" target="_blank" rel="noopener">{art}<b>{e(p["name"])}</b></a>'
+    eq = ''.join(f'<a class="lk-eq" href="{x["url"]}" target="_blank" rel="noopener"><span class="lk-eqi">{img(x["img"], x["brand"] + " " + x["model"])}</span><small>{e(x["brand"])}</small><b>{e(x["model"])}</b></a>' for x in D['shoes'] + D['electronics'])
     recent = [(x['url'], x['img'], 'Diário do 21', x['title']) for x in D['diaryEps']] + [(p['url'], p['img'], p['type'], p['title']) for p in sorted(D['posts'], key=lambda p: (p['date'][3:], p['date'][:2]), reverse=True)]
     ct = ''.join(f'<a class="lk-ct" href="{u}" target="_blank" rel="noopener">{img(im, t)}<span><small>{e(k)}</small>{e(t)}</span></a>' for u, im, k, t in recent[:6])
     return f'''<!doctype html>
@@ -44,7 +45,8 @@ def links_page():
 <nav class="lk-soc" aria-label="Redes">{soc}</nav>
 <div class="lk-top"><a class="lk-site" href="index.html"><span>Conhecer o site completo</span><b>→</b></a><a class="lk-mk" href="marcas.html"><span>Mídia kit<small>para marcas</small></span><b>→</b></a></div>
 <h2 class="lk-h">Parceiros e cupons</h2>{cup}
+<h2 class="lk-h">Tênis e equipamentos</h2><div class="lk-hx"><button class="lk-ar p" data-rail="r-eq" data-dir="-1" aria-label="Anterior">←</button><div class="lk-rail" id="r-eq">{eq}</div><button class="lk-ar n" data-rail="r-eq" data-dir="1" aria-label="Próximo">→</button></div>
 <h2 class="lk-h">Playlists no Spotify</h2><div class="lk-hx"><button class="lk-ar p" data-rail="r-pl" data-dir="-1" aria-label="Anterior">←</button><div class="lk-rail" id="r-pl">{pls}</div><button class="lk-ar n" data-rail="r-pl" data-dir="1" aria-label="Próximo">→</button></div>
 <h2 class="lk-h">Últimos conteúdos</h2><div class="lk-hx"><button class="lk-ar p" data-rail="r-ct" data-dir="-1" aria-label="Anterior">←</button><div class="lk-rail" id="r-ct">{ct}</div><button class="lk-ar n" data-rail="r-ct" data-dir="1" aria-label="Próximo">→</button></div>
 <p class="lk-foot">Posts com parceiros são publicidade.</p></main>
-<script src="site.js" defer></script></body></html>'''
+<script src="site.js" defer></script><script defer src="/_vercel/insights/script.js"></script></body></html>'''
