@@ -1,0 +1,27 @@
+.lk-body{background:var(--paper)}
+.lk-wrap{max-width:520px;margin:0 auto;padding:36px 18px 48px}
+.lk-hd{text-align:center;margin-bottom:12px}
+.lk-av{width:104px;height:104px;border-radius:50%;overflow:hidden;margin:0 auto 14px;border:3px solid var(--orange)}
+.lk-av img{width:100%;height:100%;object-fit:cover}
+.lk-name{font:800 34px/.9 var(--display);text-transform:uppercase;margin:0}
+.lk-name span{color:var(--orange)}
+.lk-bio{margin:10px 0 14px;color:var(--muted);font-size:15px}
+.lk-soc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.lk-soc a{padding:7px 14px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:14px}
+.lk-h{font:800 22px/1 var(--display);text-transform:uppercase;margin:28px 0 12px;color:var(--mar)}
+.lk{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;margin-bottom:10px;border-radius:16px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .15s}
+.lk:hover{transform:translateY(-2px)}
+.lk span{display:grid;gap:2px}.lk b{font-size:16px}.lk small{color:var(--muted);font-size:13px}
+.lk i{font-style:normal;font-size:20px;color:var(--orange)}
+.lk-c{display:grid;grid-template-columns:56px 1fr;gap:10px 14px;align-items:center;padding:16px;margin-bottom:10px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.lk-c .logo-mark{width:56px;height:40px;object-fit:contain}
+.lk-ci{display:grid}.lk-ci b{font-size:16px}.lk-ci small{color:var(--muted);font-size:13px}
+.lk-cb{grid-column:1/-1;display:flex;border:1.5px dashed var(--ink);border-radius:12px;overflow:hidden}
+.lk-cb code{flex:1;padding:10px 12px;font:700 17px/1.2 var(--display);letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lk-cb span{background:var(--orange);color:#fff;padding:10px 12px;font:800 17px/1.2 var(--display)}
+.lk-cb .copy{border:0;background:var(--ink);color:var(--paper);padding:0 14px;font:600 14px var(--body);cursor:pointer}
+.lk-go{grid-column:1/-1;font-size:14px;font-weight:600;color:var(--orange-ink);text-decoration:none}
+.lk-site{display:flex;justify-content:space-between;align-items:center;margin-top:30px;padding:20px 22px;border-radius:18px;background:var(--orange);color:#fff;text-decoration:none;font:800 26px/1 var(--display);text-transform:uppercase}
+.lk-site i{font-style:normal;transition:transform .2s}.lk-site:hover i{transform:translateX(6px)}
+.lk-foot{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}
+.lk-cb code.sm{font-size:14px;letter-spacing:0}
