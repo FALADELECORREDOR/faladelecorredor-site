@@ -25,3 +25,8 @@
 .lk-site i{font-style:normal;transition:transform .2s}.lk-site:hover i{transform:translateX(6px)}
 .lk-foot{text-align:center;color:var(--muted);font-size:12px;margin-top:20px}
 .lk-cb code.sm{font-size:14px;letter-spacing:0}
+.lk-top{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;margin-top:22px}
+.lk-top .lk-site{margin:0;font-size:22px;padding:18px}
+.lk-mk{display:flex;justify-content:space-between;align-items:center;padding:18px;border-radius:18px;background:var(--ink);color:var(--paper);text-decoration:none;font:800 22px/1 var(--display);text-transform:uppercase}
+.lk-mk span{display:grid;gap:4px}.lk-mk small{font:500 12px var(--body);text-transform:none;opacity:.75}.lk-mk i{font-style:normal}
+.lk-av{width:120px;height:120px}
