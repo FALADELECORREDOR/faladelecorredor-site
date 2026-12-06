@@ -8,20 +8,22 @@ ICON = {
 
 
 def links_page():
-    soc = ''.join(f'<a href="{u}"{" target=_blank rel=noopener" if not u.startswith("mailto") else ""} aria-label="{l}" title="{l}">{ICON[k]}</a>'
-                  for k, u, l in (('ig', S['instagram'], 'Instagram'), ('tt', S['tiktok'], 'TikTok'), ('sv', S['strava'], 'Strava'), ('em', 'mailto:' + S['email'], 'E-mail')))
+    soc = (f'<a class="ic" href="{S["instagram"]}" target="_blank" rel="noopener" aria-label="Instagram">{ICON["ig"]}</a>'
+           f'<a class="ic img" href="{S["tiktok"]}" target="_blank" rel="noopener" aria-label="TikTok"><img src="img/ic-tiktok.png" alt=""></a>'
+           f'<a class="ic sv" href="{S["strava"]}" target="_blank" rel="noopener" aria-label="Strava"><img src="img/ic-strava.png" alt=""><img class="w" src="img/ic-strava-word.png" alt="Strava"></a>'
+           f'<a class="ic" href="mailto:{S["email"]}" aria-label="E-mail">{ICON["em"]}</a>')
     DESC = {'Viggi': 'Óculos com lente polarizada UV400', 'Hound Running': 'Camisetas, regatas e shorts de corrida', 'Dobro': 'Suplementação esportiva à base de plantas'}
     cup = ''
     for b in sorted(D['brands'], key=lambda b: ['Viggi', 'Hound Running', 'Dobro'].index(b['name'])):
         sm = ' class="sm"' if len(b['code']) > 16 else ''
-        cup += (f'<div class="lk-c"><a class="lk-lg" href="{b["url"]}" target="_blank" rel="noopener">{logo(b["logo"])}</a><p class="lk-seg">{e(DESC.get(b["name"], b["segment"]))}</p>'
-                f'<div class="lk-cb"><code{sm}>{e(b["code"])}</code><span>{e(b["off"])}</span><button class="copy" data-code="{e(b["code"])}">Copiar</button></div>'
-                f'<a class="lk-go" href="{b["url"]}" target="_blank" rel="noopener">Ir para a loja →</a></div>')
+        cup += (f'<div class="lk-c"><a class="lk-row" href="{b["url"]}" target="_blank" rel="noopener">{logo(b["logo"])}<p class="lk-seg">{e(DESC.get(b["name"], b["segment"]))}</p></a>'
+                f'<div class="lk-cb"><code{sm}>{e(b["code"])}</code><span>{e(b["off"])}</span><button class="copy" data-code="{e(b["code"])}">Copiar</button>'
+                f'<a class="lk-go" href="{b["url"]}" target="_blank" rel="noopener" aria-label="Ir para a loja {e(b["name"])}">Loja ↗</a></div></div>')
     TEAM = {'Levitare': ('Pilates e fisioterapia', 'Fala que veio pelo FALA DELE, CORREDOR!: 5% OFF na fisio e na 1ª mensalidade de Pilates'),
             'Hope': ('Assessoria esportiva', 'Minha assessoria de corrida')}
     for t in D['team']:
         seg, txt = TEAM.get(t['name'], (t['segment'], ''))
-        cup += f'<a class="lk-c lk-t" href="{t["url"]}" target="_blank" rel="noopener">{logo(t["logo"])}<p class="lk-seg">{e(seg)}</p><small>{e(txt)}</small><i>→</i></a>'
+        cup += f'<a class="lk-c lk-t" href="{t["url"]}" target="_blank" rel="noopener"><span class="lk-row">{logo(t["logo"])}<p class="lk-seg">{e(seg)}</p></span>{f"<small>{e(txt)}</small>" if t["name"]=="Levitare" else ""}<i>↗</i></a>'
     covers = {'Tiro': 'pl-tiro', 'Regenerativo': 'pl-regenerativo', 'Fartlek Rock': 'pl-fartlek-rock', 'Academia': 'pl-academia', 'Com a Amora': 'pl-amora'}
     pls = ''
     for i, p in enumerate(D['playlists']['training'] + D['playlists']['mine']):
@@ -40,10 +42,9 @@ def links_page():
 <div class="lk-id"><span class="mono">FDC</span><span class="word">Fala dele,<br><span>corredor!</span></span></div>
 <p class="lk-bio">Jorge Henrique · Corredor amador · RJ · Do zero ao sonho dos 21K</p>
 <nav class="lk-soc" aria-label="Redes">{soc}</nav>
-<div class="lk-top"><a class="lk-site" href="index.html"><i class="g1"></i><i class="g2"></i><i class="g3"></i><span><small>faladelecorredor.com.br</small>Conhecer o site completo</span><b>→</b></a>
-<a class="lk-mk" href="marcas.html"><i class="g4"></i><span><small>para marcas</small>Mídia kit</span><b>→</b></a></div>
+<div class="lk-top"><a class="lk-site" href="index.html"><span>Conhecer o site completo</span><b>→</b></a><a class="lk-mk" href="marcas.html"><span>Mídia kit<small>para marcas</small></span><b>→</b></a></div>
 <h2 class="lk-h">Parceiros e cupons</h2>{cup}
-<h2 class="lk-h">Playlists no Spotify</h2><div class="lk-rail">{pls}</div>
-<h2 class="lk-h">Últimos conteúdos</h2><div class="lk-rail">{ct}</div>
+<h2 class="lk-h">Playlists no Spotify</h2><div class="lk-hx"><button class="lk-ar p" data-rail="r-pl" data-dir="-1" aria-label="Anterior">←</button><div class="lk-rail" id="r-pl">{pls}</div><button class="lk-ar n" data-rail="r-pl" data-dir="1" aria-label="Próximo">→</button></div>
+<h2 class="lk-h">Últimos conteúdos</h2><div class="lk-hx"><button class="lk-ar p" data-rail="r-ct" data-dir="-1" aria-label="Anterior">←</button><div class="lk-rail" id="r-ct">{ct}</div><button class="lk-ar n" data-rail="r-ct" data-dir="1" aria-label="Próximo">→</button></div>
 <p class="lk-foot">Posts com parceiros são publicidade.</p></main>
 <script src="site.js" defer></script></body></html>'''
