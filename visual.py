@@ -48,7 +48,7 @@ def v_marcos():
     cards = ''
     for m in D['milestones']:
         im = m['img'][0] if isinstance(m['img'], list) else m['img']
-        ph = img(im, m['title']) if im else '<div class="mk-empty">21K</div>'
+        ph = img(im, m['title']) if im else f'<div class="mk-empty">{e(m.get("badge", "21K"))}</div>'
         cards += f'<article class="mk{" nx" if m.get("next") else ""}"><div class="mk-ph">{ph}</div><span class="mk-w">{e(m["when"])}</span><h3>{e(m["title"])}</h3></article>'
     return (f'<section class="v-marcos" id="marcos"><div class="pin"><div class="pin-in">'
             f'<div class="mk-intro"><p class="eyebrow">De 120 kg à primeira meia</p><h2 class="h2">Marcos</h2><p class="muted">Continue rolando: a jornada anda para o lado →</p></div>'

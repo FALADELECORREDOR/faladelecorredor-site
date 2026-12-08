@@ -485,3 +485,15 @@ section.v-strava,section.v-provas,section.v-parc,section.v-eq,section.v-pl,secti
 .bp{width:330px}.bp .coupon code{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:clip}
 .bp .coupon{flex-wrap:wrap}.bp .coupon code{flex:1 1 100%;font-size:17px;border-bottom:1px dashed var(--line)}
 .bp .coupon .off,.bp .coupon .copy{flex:1 1 0;text-align:center;justify-content:center}
+
+/* Mídia kit em destaque */
+.hdr .cta{background:var(--orange);color:#fff;border-color:var(--orange)}
+.hdr .cta:hover{filter:brightness(1.05)}
+.nav .nav-mk{display:none}
+@media (max-width:1080px){
+  .hdr .cta{display:inline-flex;margin-left:auto;padding:8px 14px;font-size:14px}
+  .menu-btn{margin-left:8px}
+  .nav.open .nav-mk{display:block;color:var(--orange)}
+}
+
+section[id]{scroll-margin-top:72px}

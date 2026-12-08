@@ -49,7 +49,7 @@ def page(fname, title, desc, body, og='hero-desk'):
 <div class="promo" aria-live="polite"><p id="promo">{e(first['text'])} <a href="{pref}{first['link']}">{e(first['cta'])}</a></p></div>
 <header class="hdr"><div class="wrap">
   <a class="logo" href="index.html" aria-label="FALA DELE, CORREDOR!, início"><span class="mono">FDC</span><span class="word">Fala dele,<br><span>corredor!</span></span></a>
-  <nav class="nav" id="nav" aria-label="Principal">{nav}</nav>
+  <nav class="nav" id="nav" aria-label="Principal">{nav}<a class="nav-mk" href="marcas.html">Mídia kit · para marcas</a></nav>
   <a class="btn sm cta" href="marcas.html">Mídia kit</a>
   <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
 </div></header>
@@ -143,7 +143,7 @@ def hero_mosaic():
     return f'''<section class="hero-strip"><picture><source media="(max-width:760px)" srcset="img/hero-strip-m.jpg"><img src="img/hero-strip.jpg" alt="Jorge correndo em seis provas e treinos diferentes, lado a lado" fetchpriority="high"></picture>
   <div class="hs-copy"><p class="eyebrow">Ex-120 kg · ex-fumante · Rio de Janeiro</p>
   <h1 class="display">Amador pra amador.<br><em>Rumo aos 21K.</em></h1>
-  <p class="lead">Sou o Jorge. Comecei a correr em maio de 2026 e estou contando a minha jornada até realizar o meu sonho: me tornar meio-maratonista em 2027.</p>
+  <p class="lead">Sou o Jorge. Comecei a correr em abril de 2026 e estou contando a minha jornada até realizar o meu sonho: me tornar meio-maratonista em 2027.</p>
   <div class="btns"><a class="btn white" href="#strava">Acompanhar a jornada</a></div></div>
 </section>'''
 

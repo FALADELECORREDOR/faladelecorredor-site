@@ -2,6 +2,7 @@
   // menu mobile
   var btn=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
   if(btn){btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';});}
+  if(nav){nav.addEventListener('click',function(ev){if(ev.target.closest('a')&&nav.classList.contains('open')){nav.classList.remove('open');btn.setAttribute('aria-expanded',false);document.body.style.overflow='';}});}
   // borda do header ao rolar
   var hdr=document.querySelector('.hdr');
   addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>40)},{passive:true});
