@@ -1,6 +1,6 @@
 # ======== PROPOSTA VISUAL (dez/2026) ========
 ROUTE = open(os.path.join(ROOT, 'static', 'route-nb15k.txt')).read()
-RACES26 = [('Corrida Pacheco','5K',''),('Circuito das Estações · Inverno','5K','31/05'),('Corrida Venâncio','5K','14/06'),('Smart Fit Run','5K','21/06'),('Minions Run','5K','28/06'),('ASICS Golden Run','10K','12/07'),('Corrida BB','10K','19/07'),('Circuito dos Elementos','5K','26/07'),('All Running','5K','16/08'),('Maratona Fila SP','10K','23/08'),('Corrida Tamoio','4K','30/08'),('Meia da Reserva','5K','19/09'),('Meia da Reserva','10K','20/09'),('Prezunic','10K','27/09'),('NB 15K','15K','11/10'),('Bota pra Correr','5K','18/10'),('Hoka Speed Run','15K','08/11'),('Circuito das Estações · Verão','10K','06/12'),('Vera Cruz','15K','31/12')]
+RACES26 = [('Corrida Pacheco','5K',''),('Circuito das Estações · Inverno','5K','31/05'),('Corrida Venâncio','5K','14/06'),('Smart Fit Run','5K','21/06'),('Minions Run','5K','28/06'),('ASICS Golden Run','10K','12/07'),('Corrida BB','10K','19/07'),('Circuito dos Elementos','5K','26/07'),('All Running','5K','16/08'),('Maratona Fila SP','10K','23/08'),('Corrida Tamoio','4K','30/08'),('Meia da Reserva','5K','19/09'),('Meia da Reserva','10K','20/09'),('Prezunic','10K','27/09'),('NB 15K','15K','11/10'),('Bota pra Correr','5K','18/10'),('Hoka Speed Run','15K','08/11'),('Circuito das Estações · Verão','5K','06/12'),('Vera Cruz','15K','31/12')]
 HIGHLIGHT = {'ASICS Golden Run': 'primeiro 10K, no meu aniversário', 'NB 15K': 'primeiro 15K', 'Meia da Reserva': 'desafio 5K + 10K'}
 
 
@@ -33,7 +33,7 @@ def v_strava():
 def v_provas():
     tk = ''
     for n, dist, dte in RACES26:
-        done = dte not in ('06/12', '31/12')
+        done = dte != '31/12'
         hl = HIGHLIGHT.get(n)
         cls = 'tk' + (' hl' if hl else '') + ('' if done else ' nx')
         h = f'<span class="tk-h">{e(hl)}</span>' if hl else ''
