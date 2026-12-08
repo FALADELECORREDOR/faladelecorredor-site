@@ -238,6 +238,7 @@ def home():
 
 
 exec(open(os.path.join(ROOT, 'links.py'), encoding='utf-8').read())
+exec(open(os.path.join(ROOT, 'visual.py'), encoding='utf-8').read())
 
 
 def redirect(anchor):
@@ -300,7 +301,7 @@ def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     shutil.copytree(os.path.join(ROOT, 'static'), OUT)
-    pages = {'index.html': home(), 'marcas.html': marcas(), 'diario.html': diario(), 'links.html': links_page()}
+    pages = {'index.html': home_v(), 'marcas.html': marcas(), 'diario.html': diario(), 'links.html': links_page()}
     for old, anc in (('parceiros.html', 'parceiros'), ('provas.html', 'provas'), ('marcos.html', 'marcos'), ('conteudo.html', 'conteudo')):
         open(os.path.join(OUT, old), 'w', encoding='utf-8').write(redirect(anc))
     for p in POSTS:
