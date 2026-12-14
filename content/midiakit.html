@@ -1,0 +1,630 @@
+<!doctype html><html lang="pt-BR"><head><meta charset=utf8><meta name="description" content="Mídia kit do FALA DELE, CORREDOR!: números, público, cases e formatos de parceria."><meta property="og:title" content="Mídia kit · FALA DELE, CORREDOR!"><meta property="og:image" content="https://www.faladelecorredor.com.br/kit/hero-foto.jpg"><link rel="icon" href="favicon.svg"><link rel="canonical" href="https://www.faladelecorredor.com.br/marcas"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mídia Kit FDC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=Caveat:wght@700&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap">
+<style>
+/* Layout: uma coluna estreita como um quadro de largada — wordmark, números da semana, história em splits, público, marcas, formatos, contato. Visual escuro de marca, coral como única cor de ação. */
+:root {
+  --bg: #0E0D0C;
+  --surface: #191715;
+  --line: #2E2A27;
+  --fg: #F4F0EA;
+  --muted: #A39C94;
+  --coral: #FF5A1F;
+  --green: #00F48E;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Barlow", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 880px; margin: 0 auto; padding-inline: 20px; padding-block: 40px 64px; display: grid; gap: 56px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; }
+h2 { font-size: 15px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--coral); }
+p { margin: 0; }
+.num { font-variant-numeric: tabular-nums; }
+section { display: grid; gap: 20px; }
+.sub { color: var(--muted); font-size: 14px; }
+
+/* Hero */
+.hero { gap: 18px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+/* Banner lambe-lambe da marca abre a página */
+.banner { margin: 0; border-radius: 6px; overflow: hidden; background: var(--surface); }
+.banner img { display: block; width: 100%; height: auto; }
+@media (max-width: 560px) { .banner img { height: 150px; object-fit: cover; object-position: 50% 50%; } }
+.eyebrow { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+
+
+.intro-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(20px, 4vw, 40px); align-items: start; }
+.intro-text { display: grid; gap: 18px; min-width: 0; }
+.portrait { margin: 0; position: relative; z-index: 2; width: clamp(140px, 22vw, 210px); aspect-ratio: 1; margin-top: clamp(-110px, -10vw, -60px); margin-right: clamp(4px, 2vw, 20px); transform: rotate(-4deg); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; border-radius: 50%; border: 4px solid var(--coral); box-shadow: 0 0 0 6px var(--bg), 0 14px 28px rgba(0,0,0,.5); display: block; }
+@media (max-width: 600px) { .intro-row { grid-template-columns: minmax(0, 1fr) auto; } .portrait { width: 112px; margin-top: -56px; } .intro-text .thesis { font-size: 22px; } }
+
+
+/* UGC no header */
+.eyebrow .ugc { color: var(--bg); background: var(--coral); font-weight: 700; padding: 2px 10px; border-radius: 999px; letter-spacing: .14em; }
+
+/* Prazer, marca */
+.meet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 240px) minmax(0, 1fr); gap: 24px; align-items: center; }
+.meet-photo { margin: 0; aspect-ratio: 3 / 4; border-radius: 20px; overflow: hidden; border: 3px solid var(--coral); background: var(--surface); }
+.meet-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; display: block; }
+.facts { display: grid; gap: 22px; }
+.facts:first-child { text-align: right; }
+.fact { display: grid; gap: 4px; }
+.fact b { font-family: var(--display); font-size: 26px; font-weight: 800; line-height: 1; text-transform: uppercase; }
+.fact span { font-size: 15px; color: var(--muted); line-height: 1.45; }
+.fact a { color: var(--coral); text-decoration: none; font-weight: 600; }
+.fact a:hover, .fact a:focus-visible { text-decoration: underline; outline: none; }
+.fact.pet { grid-template-columns: 64px 1fr; gap: 12px; align-items: center; }
+.fact.pet img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: 50% 40%; border: 2px solid var(--coral); display: block; }
+.fact.pet div { display: grid; gap: 4px; }
+@media (max-width: 680px) {
+  .meet { grid-template-columns: 1fr; }
+  .meet-photo { width: min(70%, 240px); justify-self: center; order: -1; }
+  .facts:first-child { text-align: left; }
+}
+
+/* Celulares com vídeo */
+.phones { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px; }
+.phone { margin: 0; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.phone figcaption, .phone .ptitle { overflow-wrap: anywhere; }
+.phone .scr { position: relative; display: block; aspect-ratio: 9 / 16; border-radius: 22px; border: 6px solid #2A2724; overflow: hidden; background: var(--surface); box-shadow: 0 0 0 1px #3A3532; color: var(--fg); }
+.phone .scr::before { content: ""; position: absolute; top: 6px; left: 50%; transform: translateX(-50%); width: 38%; height: 10px; border-radius: 99px; background: #2A2724; z-index: 3; }
+.phone .scr img, .phone .scr video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.phone .play { position: absolute; inset: 0; display: grid; place-items: center; }
+.phone .play span { width: 48px; height: 48px; border-radius: 50%; background: rgba(14,13,12,.6); display: grid; place-items: center; transition: background .2s; }
+.phone a.scr:hover .play span, .phone a.scr:focus-visible .play span { background: var(--coral); }
+.phone a.scr:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+.phone .play svg { width: 18px; height: 18px; margin-left: 3px; }
+.phone .tag { position: absolute; left: 10px; bottom: 10px; z-index: 2; background: var(--coral); color: #140B08; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 3px 7px; border-radius: 3px; }
+.phone .views { font-family: var(--display); font-size: 28px; font-weight: 800; line-height: 1; }
+.phone .views small { font-family: var(--body); font-size: 13px; font-weight: 500; color: var(--muted); }
+.phone .ptitle { font-family: var(--display); font-size: 20px; font-weight: 800; text-transform: uppercase; line-height: 1.05; }
+.phone .gain { justify-self: start; background: var(--green); color: var(--bg); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; line-height: 1.3; }
+.phone figcaption { font-size: 13px; color: var(--muted); line-height: 1.4; }
+
+/* Como trabalhar juntos */
+.ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.way { display: grid; gap: 10px; align-content: start; border-left: 3px solid var(--coral); padding-left: 16px; }
+.pill { justify-self: start; background: var(--coral); color: #140B08; font-family: var(--display); font-size: 19px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; padding: 6px 18px; border-radius: 999px; }
+.way p { color: var(--muted); max-width: 44ch; }
+
+/* Etapas */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; counter-reset: s; }
+.steps li { counter-increment: s; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; display: grid; gap: 6px; align-content: start; }
+.steps li::before { content: counter(s, decimal-leading-zero); font-family: var(--display); font-size: 36px; font-weight: 800; color: var(--coral); line-height: 1; }
+.steps b { font-family: var(--display); font-size: 21px; font-weight: 800; text-transform: uppercase; }
+.steps span { font-size: 14px; color: var(--muted); line-height: 1.45; }
+
+/* Próximas provas */
+.races { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.bib { background: var(--fg); color: #141210; border-radius: 6px; padding: 16px 18px 18px; display: grid; gap: 6px; position: relative; }
+.bib::before, .bib::after { content: ""; position: absolute; top: 10px; width: 8px; height: 8px; border-radius: 50%; background: var(--bg); }
+.bib::before { left: 10px; } .bib::after { right: 10px; }
+.bib .dist { font-family: var(--display); font-size: 52px; font-weight: 800; line-height: .9; color: var(--coral); }
+.bib .rname { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1.1; text-transform: uppercase; }
+.bib .rdate { font-size: 14px; color: #5B544D; }
+.bib .count { margin-top: 8px; border-top: 2px dashed #CFC7BD; padding-top: 10px; display: flex; align-items: baseline; gap: 8px; }
+.bib .count b { font-family: var(--display); font-size: 40px; font-weight: 800; line-height: 1; }
+.bib .count span { font-size: 14px; font-weight: 600; color: #5B544D; }
+.bib.goal { background: var(--coral); }
+.bib.goal .dist { color: #141210; }
+.bib.goal .rdate, .bib.goal .count span { color: #3A1810; }
+.bib.goal .count { border-top-color: rgba(20,18,16,.35); }
+
+/* Fechamento */
+.closing { display: grid; justify-items: center; gap: 12px; padding-top: 8px; }
+.closing img { width: clamp(140px, 30vw, 220px); height: auto; }
+.thesis { font-family: var(--display); font-size: clamp(22px, 4.4vw, 30px); font-weight: 600; line-height: 1.15; max-width: 30ch; }
+.intro { max-width: 62ch; color: var(--muted); }
+.intro strong { color: var(--fg); font-weight: 600; }
+.handles { display: flex; gap: 10px; flex-wrap: wrap; }
+.handles a { color: var(--fg); text-decoration: none; border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; font-size: 14px; }
+.handles a:hover, .handles a:focus-visible { border-color: var(--coral); outline: none; }
+
+/* Números */
+.stamp { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.platform { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px; display: grid; gap: 16px; align-content: start; }
+.platform h3 { font-size: 22px; font-weight: 700; display: flex; justify-content: space-between; align-items: baseline; }
+.platform h3 small { font-family: var(--body); font-size: 13px; font-weight: 500; color: var(--muted); }
+.big { font-family: var(--display); font-size: 56px; font-weight: 800; line-height: 1; }
+.big + .sub { margin-top: -10px; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; font-size: 15px; border-top: 1px solid var(--line); padding-top: 14px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 600; text-align: right; }
+
+
+/* Destaques: verde marca o que vende */
+.highlights { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.hl-card { border: 2px solid var(--green); border-radius: 6px; padding: 18px 18px 16px; display: grid; gap: 6px; align-content: start; background: color-mix(in srgb, var(--green) 7%, var(--bg)); }
+.hl-card b { font-family: var(--display); font-size: 48px; font-weight: 800; line-height: 1; color: var(--green); }
+.hl-card span { font-size: 15px; line-height: 1.35; }
+.hl-card small { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.kv .key { color: var(--fg); font-weight: 600; }
+.kv dd.key { color: var(--bg); background: var(--green); padding: 0 6px; border-radius: 3px; justify-self: end; }
+
+/* Splits */
+.story { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; align-items: start; }
+.weight { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; font-family: var(--display); }
+.weight .from { font-size: 44px; font-weight: 700; color: var(--muted); text-decoration: line-through; text-decoration-thickness: 3px; text-decoration-color: var(--coral); }
+.weight .arrow { font-size: 28px; color: var(--muted); }
+.weight .to { font-size: 64px; font-weight: 800; }
+.splits { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--fg); }
+.splits li { display: grid; grid-template-columns: 72px 1fr auto; align-items: baseline; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.splits .dist { font-family: var(--display); font-size: 24px; font-weight: 700; }
+.splits .race { color: var(--muted); font-size: 14px; }
+.splits .time { font-family: var(--display); font-size: 26px; font-weight: 700; }
+.splits li.next .dist, .splits li.next .time { color: var(--coral); }
+.loading::after { content: ""; display: inline-block; width: 1.2em; text-align: left; animation: dots 1.4s steps(4) infinite; }
+@keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+@media (prefers-reduced-motion: reduce) { .loading::after { animation: none; content: "..."; } }
+
+/* Público */
+.audience { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
+.audience h3 { font-family: var(--body); font-size: 14px; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+.bars { display: grid; gap: 10px; }
+.bar { display: grid; grid-template-columns: 96px 1fr 52px; align-items: center; gap: 10px; font-size: 14px; }
+.bar .track { height: 10px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.bar .fill { height: 100%; background: var(--muted); }
+.bar.top .fill { background: var(--coral); }
+.bar .pct { text-align: right; font-weight: 600; }
+.bar .label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Destaques */
+.posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+.post { display: grid; gap: 8px; align-content: start; margin: 0; }
+.post .cover { position: relative; aspect-ratio: 4 / 5; border-radius: 4px; overflow: hidden; background: var(--surface); }
+.post .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.post .badge { position: absolute; left: 8px; top: 8px; background: var(--bg); color: var(--fg); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 4px 8px; border-radius: 2px; }
+.post .views { font-family: var(--display); font-size: 32px; font-weight: 800; line-height: 1; border-top: 2px solid var(--coral); padding-top: 10px; }
+.post .views small { font-family: var(--body); font-size: 13px; font-weight: 500; color: var(--muted); }
+.post .meta { font-size: 14px; color: var(--muted); }
+
+/* Marcas */
+.brands { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.brand { display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 200px) 1fr; gap: 6px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.brand .seg { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--coral); font-weight: 600; line-height: 1.4; }
+.brands-head { display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 200px) 1fr; gap: 24px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); padding-bottom: 8px; }
+.brand strong { font-family: var(--display); font-size: 24px; font-weight: 700; }
+.brand strong a { color: var(--fg); text-decoration: none; border-bottom: 2px solid var(--line); }
+.brand strong a:hover, .brand strong a:focus-visible { border-color: var(--coral); outline: none; }
+.brand p { color: var(--muted); }
+.brand p b { color: var(--green); font-weight: 600; }
+.brand .code { font-family: var(--display); font-size: 18px; font-weight: 700; letter-spacing: .04em; color: var(--fg); border: 1px dashed var(--muted); padding: 2px 8px; border-radius: 3px; word-break: break-all; }
+@media (max-width: 560px) { .brand { grid-template-columns: 1fr; } .brands-head { display: none; } }
+
+/* Formatos */
+.packs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.pack { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px; display: grid; gap: 8px; align-content: start; }
+.pack h3 { font-size: 26px; font-weight: 800; text-transform: uppercase; }
+.pack .for { font-size: 13px; color: var(--muted); }
+
+/* Contato */
+.contact { background: var(--coral); color: #140B08; border-radius: 6px; padding: 28px 24px; display: grid; gap: 14px; }
+.contact h2 { color: #140B08; }
+.contact .cta { font-family: var(--display); font-size: clamp(30px, 6vw, 44px); font-weight: 800; line-height: 1; text-transform: uppercase; }
+.mailrow { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.mail { font-size: 18px; font-weight: 600; user-select: all; word-break: break-all; }
+.copy { font: 600 14px var(--body); background: #140B08; color: var(--fg); border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.copy:focus-visible { outline: 2px solid #140B08; outline-offset: 3px; }
+footer { color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+
+
+<style>
+/* Nova identidade (manual v1): caderno de treino. Papel com grão, tinta, brasa só como acento. */
+:root{--bg:#eee8dc;--surface:#f6f2ea;--line:#d6ccbc;--fg:#181614;--muted:#675f55;--coral:#e8541e;--green:#e8541e;--ink:#181614;--paper:#eee8dc;
+--display:"Instrument Serif",Georgia,serif;--mono:"Space Mono",ui-monospace,Menlo,monospace;--hand:"Caveat",cursive;color-scheme:light}
+body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .24 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+h2{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--muted);display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--coral);flex:none}
+.hero{border-bottom:1px solid var(--line)}
+.mast{display:grid;gap:10px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.name{font-family:var(--display);font-weight:400;font-size:clamp(56px,11vw,112px);line-height:.92;letter-spacing:-.01em}
+.name i{font-style:italic}
+.hand{font-family:var(--hand);font-size:clamp(24px,4vw,32px);color:var(--coral);line-height:1.1}
+.thesis{font-family:var(--display);font-weight:400;font-size:clamp(24px,4.4vw,32px);line-height:1.15}
+.eyebrow{font-family:var(--mono);font-size:11px}
+.eyebrow .ugc{background:var(--ink);color:var(--paper)}
+.portrait{margin-top:0;transform:rotate(2deg);background:#fbf9f4;padding:10px 10px 28px;box-shadow:0 10px 24px rgba(40,30,20,.18)}
+.portrait::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;transform:translateX(-50%) rotate(-4deg);background:rgba(226,214,186,.85)}
+.portrait img{border-radius:0;border:0;box-shadow:none}
+@media (max-width:600px){.portrait{width:120px;margin-top:0}}
+.meet-photo{border:10px solid #fbf9f4;border-bottom-width:28px;border-radius:0;box-shadow:0 10px 24px rgba(40,30,20,.18);transform:rotate(-1.5deg)}
+.fact b{font-family:var(--display);font-weight:400;font-size:28px;text-transform:none}
+.fact a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--coral);text-underline-offset:3px}
+.fact.pet img{border:3px solid #fbf9f4;box-shadow:0 2px 8px rgba(40,30,20,.2)}
+.platform,.pack,.steps li{background:var(--surface);border-color:var(--line);border-radius:2px}
+.platform h3{font-size:30px;font-weight:400}
+.big{font-family:var(--display);font-weight:400;font-size:64px}
+.kv dd.key{color:var(--ink);background:linear-gradient(transparent 45%,rgba(232,84,30,.55) 45%);border-radius:0;padding:0 4px}
+.hl-card{border:1px solid var(--line);background:var(--surface);border-radius:2px}
+.hl-card b{font-family:var(--display);font-weight:400;font-size:clamp(36px,4.6vw,46px);white-space:nowrap;color:var(--fg);background:linear-gradient(transparent 62%,rgba(232,84,30,.5) 62%);justify-self:start;padding:0 4px}
+.hl-card small{font-family:var(--mono);font-size:10.5px}
+.splits{border-top:2px solid var(--fg)}
+.splits .dist,.splits .time{font-family:var(--display);font-weight:400;font-size:30px}
+.splits .race{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.bib{background:#fbf9f4;color:var(--ink);border:1px solid var(--line);border-radius:2px}
+.bib::before,.bib::after{background:var(--bg)}
+.bib .dist{font-family:var(--display);font-weight:400;font-size:60px}
+.bib .rname{font-family:var(--display);font-weight:400;font-size:24px;text-transform:none}
+.bib .rdate{color:var(--muted)}
+.bib .count b{font-family:var(--display);font-weight:400;font-size:44px}
+.bib .count span{color:var(--muted)}
+.bib.goal{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.bib.goal .dist{color:var(--coral)}
+.bib.goal .rdate,.bib.goal .count span{color:#b9b0a3}
+.bib.goal .count{border-top-color:#3a352f}
+.bar .fill{background:#b9ae9e}.bar.top .fill{background:var(--coral)}
+.bar .track{background:#ddd3c4}
+.audience h3{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.phone .scr{border-color:var(--ink);box-shadow:0 8px 20px rgba(40,30,20,.18)}
+.phone .scr::before{background:var(--ink)}
+.phone .tag{background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:10px;font-weight:700}
+.phone .views,.phone .ptitle{font-family:var(--display);font-weight:400;text-transform:none}
+.phone .views{font-size:34px}.phone .ptitle{font-size:26px}
+.phone .gain{background:linear-gradient(transparent 20%,rgba(232,84,30,.6) 20%);color:var(--ink);font-family:var(--hand);font-size:20px;text-transform:none;letter-spacing:0;padding:0 6px}
+.phone .play span{background:rgba(24,22,20,.55);color:var(--paper)}
+.way{border-left:0;padding-left:0}
+.pill{background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.08em;padding:6px 14px}
+.pack h3{font-family:var(--display);font-weight:400;font-size:34px;text-transform:none}
+.pack .for{font-family:var(--hand);font-size:20px;color:var(--coral)}
+.brand strong{font-family:var(--display);font-weight:400;font-size:28px}
+.brand strong a{border-bottom-color:var(--coral)}
+.brand .seg{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.brand .code{font-family:var(--mono);font-size:14px;border-color:var(--fg);background:#fbf9f4}
+.brand p b{color:var(--fg);background:linear-gradient(transparent 55%,rgba(232,84,30,.45) 55%)}
+.contact{background:var(--ink);color:var(--paper);border-radius:2px}
+.contact h2{color:#b9b0a3}
+.contact .cta{font-family:var(--display);font-weight:400;font-size:clamp(40px,8vw,64px);text-transform:none}
+.contact .cta::after{content:" bora correr juntos!";display:none}
+.mail{color:var(--paper)}
+.copy{background:var(--coral);color:var(--ink);font-family:var(--mono);font-size:13px}
+.copy:focus-visible{outline-color:var(--coral)}
+.sig{font-family:var(--hand);font-size:44px;color:var(--coral);line-height:1}
+footer span:last-child{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+a:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+</style>
+
+<style>
+/* Linhas C (foto) e B (lambe-lambe de marcos) */
+.phones-4{grid-template-columns:repeat(4,minmax(0,1fr))}@media (max-width:640px){.phones-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rua{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.rua figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--ink)}
+.rua figure:nth-child(odd){transform:translateY(14px)}
+.rua img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:640px){.rua{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hand-note{font-family:var(--hand);font-size:26px;color:var(--coral);margin-top:14px}
+.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:720px){.posters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:440px){.posters{grid-template-columns:1fr}}
+.poster{position:relative;min-height:250px;padding:58px 20px 20px;display:grid;align-content:end;gap:8px;color:var(--ink);background:#e9e0cd url("kit/lambe.jpg") center/cover;box-shadow:0 8px 18px rgba(40,30,20,.16);transform:rotate(-.8deg)}
+.poster:nth-child(even){transform:rotate(.9deg)}
+.poster.hot{background-color:var(--coral);background-blend-mode:multiply}
+.poster b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:clamp(46px,6vw,64px);white-space:nowrap;line-height:.88;letter-spacing:-.01em;text-transform:uppercase}
+.poster span:last-child{font-size:15px;font-weight:600;line-height:1.3;max-width:24ch}
+.poster .strip{position:absolute;top:16px;left:-8px;right:-8px;background:var(--ink);color:var(--paper);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:17px;letter-spacing:.06em;text-transform:uppercase;padding:7px 20px;white-space:nowrap;overflow:hidden;transform:rotate(-1.5deg);clip-path:polygon(0 12%,3% 0,9% 10%,15% 2%,22% 9%,30% 0,38% 8%,47% 1%,55% 9%,63% 0,72% 8%,80% 2%,88% 10%,95% 0,100% 8%,100% 90%,96% 100%,89% 91%,81% 99%,73% 90%,64% 100%,56% 92%,47% 100%,39% 91%,30% 99%,22% 90%,14% 100%,7% 92%,0 100%)}
+.poster.hot .strip{background:var(--ink)}
+.poster.img{padding:0;margin:0;background:none}
+.poster.img img{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+
+<style>
+/* Manual v2: foto anotada na capa */
+.herofoto{position:relative;margin:0;overflow:hidden;background:var(--ink);aspect-ratio:16/10;max-height:560px}
+.herofoto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.herofoto figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px clamp(18px,4vw,36px);display:grid;gap:6px}
+.herofoto .mono{color:#f4f0e8;opacity:.85}
+.herofoto .name{font-family:var(--hand);font-weight:700;color:#f4f0e8;font-size:clamp(48px,10vw,104px);line-height:.9;letter-spacing:0;text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:5px;text-underline-offset:10px}
+.herofoto .hand{color:#f4f0e8}
+.intro-row{grid-template-columns:1fr}
+.portrait{display:none}
+.feedv2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.feedv2 figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--ink)}
+.feedv2 img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:640px){.feedv2{grid-template-columns:repeat(2,minmax(0,1fr))}.herofoto{aspect-ratio:4/5;max-height:none}.herofoto img{object-position:50% 25%}}
+</style>
+<style>.siteback{position:fixed;top:max(12px,env(safe-area-inset-top,0px));left:12px;z-index:50;font:700 12px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;background:#181614;color:#eee8dc;text-decoration:none;padding:9px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}.siteback:hover,.siteback:focus-visible{background:#e8541e;color:#181614}</style><a class="siteback" href="/">&#8592; Site</a><main class="wrap" id="kit">
+  <header class="hero">
+    <figure class="herofoto"><img src="kit/hero-foto.jpg" alt="Jorge sorrindo durante um treino, de boné branco e óculos espelhados" width="1600" height="1000"><figcaption><span class="mono">Mídia kit · Dez 2026 · Rio de Janeiro</span><h1 class="name">fala dele, corredor</h1><span class="hand">amador pra amador, rumo aos 21K</span></figcaption></figure>
+    <div class="intro-row">
+      <div class="intro-text">
+      <div class="eyebrow"><span class="ugc">UGC Creator</span><span>Mídia kit</span><span>·</span><span>Rio de Janeiro</span><span>·</span><span>Corrida e lifestyle</span></div>
+      <p class="thesis">Ex-120kg, ex-fumante e a caminho da primeira meia maratona.</p>
+      <nav class="handles" aria-label="Redes">
+        <a href="https://www.instagram.com/faladelecorredor/" target="_blank" rel="noopener">Instagram @faladelecorredor</a>
+        <a href="https://www.tiktok.com/@faladelecorredor" target="_blank" rel="noopener">TikTok @faladelecorredor</a>
+        <a href="https://strava.app.link/iRO5FhT9N6b" target="_blank" rel="noopener">Treinos no Strava</a>
+      </nav>
+      </div>
+      <figure class="portrait"><img src="kit/portrait.jpg" alt="Jorge Henrique correndo uma prova de 10K no Rio, com o número 1461" width="520" height="520"></figure>
+    </div>
+  </header>
+
+  <section aria-labelledby="h-prazer">
+    <h2 id="h-prazer">Prazer, Jorge Henrique</h2>
+    <div class="meet">
+      <div class="facts">
+        <div class="fact"><b>Publicitário</b><span>Pós-graduado em influência digital. Penso a peça com olhar de marca e entrego com cara de quem usa de verdade.</span></div>
+        <div class="fact"><b>Ex-120 kg e ex-fumante</b><span>Hoje 87 kg, com 19 provas em 2026, até 15K, voltando de lesão rumo à primeira meia maratona.</span></div>
+        <div class="fact"><b>Assessoria Hope</b><span>Treino com acompanhamento desde outubro de 2026, rumo à Meia do Rio.</span></div>
+      </div>
+      <figure class="meet-photo"><img src="kit/me.jpg" alt="Jorge sorrindo e apontando para a câmera, ao lado da sua moto Hunter 350" width="660" height="880"></figure>
+      <div class="facts">
+        <div class="fact"><b>38 anos, carioca</b><span>Corrida, moda, motociclista (Hunter 350), festivais, praia, viagens e skincare.</span></div>
+        <div class="fact pet"><img src="kit/amora.jpg" alt="Amora, american bully marrom e branca, de língua de fora" width="320" height="320"><div><b>Pai da Amora</b><span>Uma american bully especial. <a href="https://www.instagram.com/amorinhabully/" target="_blank" rel="noopener">@amorinhabully</a></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-rua">
+    <h2 id="h-rua">Na rua</h2>
+    <div class="rua">
+      <figure><img src="kit/rua-1.jpg" alt="Jorge correndo uma prova em Copacabana, de regata preta" loading="lazy"></figure>
+      <figure><img src="kit/rua-2.jpg" alt="Jorge correndo na subida da Prainha, de boné vermelho" loading="lazy"></figure>
+      <figure><img src="kit/rua-3.jpg" alt="Jorge correndo a Golden Run com outros corredores" loading="lazy"></figure>
+      <figure><img src="kit/rua-4.jpg" alt="Jorge treinando na orla de roupa Hound" loading="lazy"></figure>
+    </div>
+    <p class="hand-note">foto real, de prova e de treino. nada de estúdio.</p>
+  </section>
+
+  <section aria-labelledby="h-feed">
+    <h2 id="h-feed">Como fica no feed</h2>
+    <div class="feedv2">
+      <figure><img src="kit/feed-manifesto.jpg" alt="Capa com foto de Jorge e o título à mão: o que muda por aqui" loading="lazy"></figure>
+      <figure><img src="kit/feed-pisada.jpg" alt="Capa com Jorge correndo na orla, título à mão sobre a pisada e um círculo no calcanhar" loading="lazy"></figure>
+      <figure><img src="kit/feed-diario.jpg" alt="Capa do Diário do 21 em modo recuperação, com os números da semana" loading="lazy"></figure>
+      <figure><img src="kit/feed-race.jpg" alt="Capa de race report da Hoka Speed Run 15K com o bordão chegou é pódio" loading="lazy"></figure>
+    </div>
+    <p class="hand-note">você na capa, anotação à mão e número real. o caderno fica por dentro.</p>
+  </section>
+
+  <section aria-labelledby="h-numeros">
+    <div class="stamp"><h2 id="h-numeros">Marcos e números</h2><span class="sub num" id="updated"></span></div>
+    <div class="posters num" id="highlights"></div>
+    <div class="platforms" id="platforms"></div>
+  </section>
+
+  <section aria-labelledby="h-jornada">
+    <h2 id="h-jornada">Meus números</h2>
+    <ul class="splits num" id="splits"></ul>
+    <p class="sub" id="goal"></p>
+  </section>
+
+  <section aria-labelledby="h-provas">
+    <h2 id="h-provas">Próximas provas</h2>
+    <div class="races num" id="races"></div>
+  </section>
+
+  <section aria-labelledby="h-publico">
+    <h2 id="h-publico">Quem acompanha</h2>
+    <div class="audience" id="audience"></div>
+  </section>
+
+  <section aria-labelledby="h-destaques">
+    <h2 id="h-destaques">Conteúdos em destaque</h2>
+    <div class="phones phones-4 num" id="posts"></div>
+  </section>
+
+  <section aria-labelledby="h-parceiros">
+    <h2 id="h-parceiros">Conteúdos com parceiros</h2>
+    <div class="phones" id="partner-posts"></div>
+  </section>
+
+  <section aria-labelledby="h-marcas">
+    <h2 id="h-marcas">Marcas que correm comigo</h2>
+    <div><div class="brands-head" aria-hidden="true"><span>Marca</span><span>Segmento</span><span>Cupom</span></div>
+    <div class="brands" id="brands"></div></div>
+  </section>
+
+  <section aria-labelledby="h-formatos">
+    <h2 id="h-formatos">Como podemos trabalhar juntos</h2>
+    <div class="ways">
+      <div class="way"><span class="pill">Influenciador</span><p>A marca me contrata para criar conteúdo sobre o produto e divulgar para a minha audiência, no feed, nos stories e no TikTok.</p></div>
+      <div class="way"><span class="pill">UGC Creator</span><p>Crio o conteúdo para a marca usar nas próprias redes, anúncios e site, com roteiro de publicitário e a naturalidade de quem usa o produto.</p></div>
+    </div>
+    <div class="packs" id="packs"></div>
+  </section>
+
+  <section class="contact" aria-labelledby="h-contato">
+    <h2 id="h-contato">Contato</h2>
+    <p class="cta">Bora correr <i>juntos?</i></p>
+    <div class="mailrow">
+      <span class="mail" id="mail">faladelecorredor@gmail.com</span>
+      <button class="copy" id="copy" type="button">Copiar e-mail</button>
+    </div>
+  </section>
+
+  <footer class="closing">
+    <span class="sig">fala dele, corredor!</span>
+    <span>FALA DELE CORREDOR · Rio de Janeiro</span>
+  </footer>
+</main>
+
+<script>
+/* ============================================================
+   DADOS DO MÍDIA KIT — atualize só este bloco.
+   ============================================================ */
+const DATA = {
+  updated: "2026-12-14",
+  /* Instagram: fechamento mensal a partir dos prints do Painel profissional (pasta MÍDIA KIT/Insights Instagram) */
+  instagram: { period: "últimos 30 dias (14/10 a 12/11/2026)", followers: 2531, views: 149716, engaged: 3835, nonFollowers: 66.7, interactions: 11377, newFollowers: 1146 },
+  /* TikTok: fechamento mensal a partir do Excel do TikTok Studio (pasta MÍDIA KIT/Insights TikTok) */
+  tiktok: { period: "últimos 28 dias (até 02/11/2026)", followers: 237, views: 4600, viewsGrowth: 41.3, profileViews: 21, likes: 136, comments: 4, bestViews: 626 },
+  weight: { from: 120, to: 87 },
+  goal: "Próxima linha de chegada: Meia Maratona do Rio, maio de 2027.",
+  /* Próximas provas: date no formato AAAA-MM-DD; sem data confirmada, use null e preencha "when".
+     goal: true destaca a prova principal. */
+  races: [
+    { name: "Hoka Speed", distance: "15K", date: "2026-11-08" },
+    { name: "Circuito das Estações · Verão", distance: "10K", date: "2026-12-06" },
+    { name: "Vera Cruz", distance: "15K", date: "2026-12-31" },
+    { name: "Meia Maratona do Rio", distance: "21K", date: null, when: "Maio de 2027 · inscrição feita", goal: true }
+  ],
+  splits: [
+    { dist: "5K", time: "28:21" },
+    { dist: "7,5K", time: "45:42" },
+    { dist: "10K", time: "59:13" },
+    { dist: "15K", time: "1:33:38" },
+    { dist: "21K", time: null }
+  ],
+  ages: [
+    { label: "18–24", pct: 2.2 }, { label: "25–34", pct: 31.7 }, { label: "35–44", pct: 44.1 },
+    { label: "45–54", pct: 13.7 }, { label: "55+", pct: 8.2 }
+  ],
+  gender: [ { label: "Homens", pct: 45.0 }, { label: "Mulheres", pct: 42.3 }, { label: "Outros", pct: 12.7 } ],
+  cities: [
+    { label: "Rio de Janeiro", pct: 49.6 }, { label: "Niterói", pct: 5.9 },
+    { label: "São Paulo", pct: 5.4 }, { label: "São Gonçalo", pct: 2.4 }
+  ],
+  /* Ordenados por alcance/visualizações (sorteio: alcance informado pelo Jorge em 14/11). hl: true destaca em verde o ganho de seguidores. */
+  posts: [
+    { img: "kit/post-sorteio.jpg", alt: "Capa do carrossel: vou sortear 2 kits pra correr o Circuito das Estações", type: "Carrossel", date: "27/10", big: 65000, bigLabel: "pessoas alcançadas", note: "5.991 comentários e 271 compartilhamentos", gain: "+473 seguidores com um único post", url: "https://www.instagram.com/faladelecorredor/p/DfAE44mkXru/" },
+    { img: "kit/post-5k.jpg", alt: "Capa do carrossel: quão lento é um 5K de 30 minutos, realmente?", type: "Carrossel", date: "23/10", views: 19504, reach: 12410, note: "393 curtidas, 57 compartilhamentos e 35 salvamentos", gain: "carrossel educativo mais visto", url: "https://www.instagram.com/faladelecorredor/p/De18QMUEY2A/" },
+    { img: "kit/post-ding.jpg", alt: "Jorge correndo no meio do pelotão de uma prova, com o texto: quando estiver tendo um dia ruim, lembre-se do que Red Hot disse", type: "Reels", date: "23/10", views: 2800, reach: 2033, note: "88 curtidas e 17 compartilhamentos", url: "https://www.instagram.com/faladelecorredor/reel/De2Dq_6JPE1/" },
+    { img: "kit/post-veem.jpg", alt: "Capa do carrossel: como meu treinador me vê, com Jorge correndo com braços e pernas de robô", type: "Carrossel", date: "22/10", views: 2427, reach: 1051, note: "84 curtidas · humor de identificação", url: "https://www.instagram.com/faladelecorredor/p/DezZdJNEYIi/" },
+    { img: "kit/post-boasvindas.jpg", alt: "Capa do carrossel de boas-vindas para quem chegou pelo sorteio", type: "Carrossel", date: "03/11", views: 1699, reach: 627, note: "boas-vindas pra galera nova · 72 curtidas", url: "https://www.instagram.com/faladelecorredor/p/DfS2e9yCXIu/" },
+    { img: "kit/post-2mil.jpg", alt: "Capa do carrossel: fala dos 2.000 seguidores dele, muito obrigado", type: "Carrossel", date: "06/11", views: 1494, reach: 525, note: "16 comentários de parabéns", url: "https://www.instagram.com/faladelecorredor/p/DfZ7U-ikXDC/" },
+    { img: "kit/post-tbt.jpg", alt: "Foto de Jorge correndo de boné vermelho com o texto: chat, deixa essa foto mais clara", type: "Carrossel", date: "05/11", views: 1468, reach: 619, note: "trend do chat com o tbt de antes da corrida · 56 curtidas", url: "https://www.instagram.com/faladelecorredor/p/DfX8tZAiTYu/" },
+    { img: "kit/post-racereport.jpg", alt: "Capa do reels: race report Hoka Speed Run, Jorge caminhando na chuva", type: "Reels", date: "10/11", views: 759, reach: 446, note: "relato sincero da lesão no km 9 · 3 dias no ar", url: "https://www.instagram.com/faladelecorredor/reel/DfkH-b0hhRS/" }
+  ],
+  /* Conteúdos com parceiros. Para tocar o vídeo na página, adicione video: "kit/videos/arquivo.mp4". */
+  partnerPosts: [
+    { brand: "Hound Running", title: "Os 3 testes do meu boné", img: "kit/partner-hound-3.jpg", alt: "Capa do Reels: bonés de corrida, 3 testes, com Jorge segurando três bonés da Hound", type: "Reels", date: "20/10", note: "UGC para a Hound: suor, leveza e estilo. 2,4 mil visualizações, 1,8 mil contas alcançadas e 14 comentários, com o cupom FALADELE.", url: "https://www.instagram.com/faladelecorredor/reel/DeuPIoERTfB/" },
+    { brand: "Dobro", title: "O suspense do lançamento", img: "kit/partner-dobro-2.jpg", alt: "Capa do carrossel: cuidado, o conteúdo a seguir pode ativar sua ansiedade", type: "Carrossel", date: "28/10", note: "Teaser do lançamento do Sport Whey Protein: a caixa misteriosa que só podia ser aberta em 29/10. 1,4 mil visualizações e 13 comentários com palpites.", url: "https://www.instagram.com/faladelecorredor/p/DfCs2iHkZYG/" },
+    { brand: "Viggi", title: "Fiquei na dúvida, levei os 3", img: "kit/partner-viggi-bf.jpg", alt: "Capa do Reels da Black November Viggi, em preto e branco com a lente laranja do óculos", type: "Reels", date: "11/11", note: "Black November da Viggi: três óculos, compre 2 leve 3 e o cupom FALADELECORREDOR. 674 visualizações em 2 dias.", url: "https://www.instagram.com/faladelecorredor/reel/DfmwRZBhBvX/" },
+    { brand: "Hound Running", title: "Monta o kit comigo", img: "kit/partner-hound-bf.jpg", alt: "Capa do carrossel Black Friday Hound: monta o kit comigo", type: "Carrossel", date: "12/11", note: "Black Friday da Hound com a conta aberta de 3 kits: leve 3 pague 2, mais 15% com FALADELE e 5% no Pix. No ar desde 12/11.", url: "https://www.instagram.com/faladelecorredor/p/DfpPO-UEWoX/" },
+    { brand: "Viggi", title: "Amor nos primeiros 12 km", img: "kit/partner-viggi.jpg", alt: "Jorge na orla usando o óculos Viggi Mask Race Sunset", type: "Reels", date: "03/10", note: "Anúncio da parceria com o Mask Race Sunset, testado em 12 km de chuva e vento.", url: "https://www.instagram.com/faladelecorredor/reel/DeC2-v2pfZ6/" }
+  ],
+  brands: [
+    { name: "Hound Running", segment: "Vestuário esportivo e acessórios de corrida", url: "https://houndrunning.com.br/", code: "FALADELE", off: "15%", result: "Quase R$ 3 mil em vendas pelo meu cupom em um mês." },
+    { name: "Viggi", segment: "Óculos e acessórios", url: "https://viggibr.com.br/", code: "FALADELECORREDOR", off: "10%" },
+    { name: "Dobro", segment: "Suplementação: géis de carboidrato, creatina e sais", url: "https://soudobro.com.br/", code: "DOBROFALADELECORREDOR", off: "15%" },
+    { name: "Correndo em Foco", segment: "Fotos de provas de corrida, pela Banlek", url: "https://banlek.com/correndoemfoco", code: "FALADELECORREDOR15", off: "15%" }
+  ],
+  packs: [
+    { name: "Stories", body: "De 3 a 5 stories em um dia, com link ou cupom.", for: "Primeiro teste com a marca" },
+    { name: "Reels", body: "1 Reels no feed, versão no TikTok e 3 stories de apoio.", for: "Lançamento de produto" },
+    { name: "Jornada", body: "Uma entrega por mês até a meia maratona, dentro da série da jornada.", for: "Tênis, roupa, relógio, suplemento" }
+  ]
+};
+/* ============================================================ */
+
+const fmt = n => n >= 1000 ? (n / 1000).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " mil" : n.toLocaleString("pt-BR");
+const exact = n => n.toLocaleString("pt-BR");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const date = d => { const [y, m, dd] = d.split("-"); return `${dd}/${m}/${y}`; };
+
+document.getElementById("updated").textContent = `Atualizado em ${date(DATA.updated)}`;
+
+const ig = DATA.instagram, tt = DATA.tiktok;
+document.getElementById("platforms").innerHTML = `
+  <article class="platform">
+    <h3>Instagram <small>@faladelecorredor</small></h3>
+    <div class="big num">${exact(ig.followers)}</div><p class="sub">seguidores</p>
+    <dl class="kv num">
+      <dt class="key">Visualizações</dt><dd class="key">${fmt(ig.views)}</dd>
+      <dt>Contas com interação</dt><dd>${fmt(ig.engaged)}</dd>
+      <dt class="key">Visualizações de não seguidores</dt><dd class="key">${ig.nonFollowers.toLocaleString("pt-BR")}%</dd>
+      <dt>Interações</dt><dd>${fmt(ig.interactions)}</dd>
+      <dt class="key">Novos seguidores</dt><dd class="key">+${exact(ig.newFollowers)}</dd>
+    </dl>
+    <p class="sub">Período: ${ig.period}</p>
+  </article>
+  <article class="platform">
+    <h3>TikTok <small>@faladelecorredor</small></h3>
+    <div class="big num">${fmt(tt.views)}</div><p class="sub">visualizações de vídeo</p>
+    <dl class="kv num">
+      <dt class="key">Crescimento das visualizações</dt><dd class="key">+${tt.viewsGrowth.toLocaleString("pt-BR")}%</dd>
+      <dt>Seguidores</dt><dd>${exact(tt.followers)}</dd>
+      <dt>Curtidas</dt><dd>${exact(tt.likes)}</dd>
+      <dt>Visualizações do perfil</dt><dd>${exact(tt.profileViews)}</dd>
+      <dt>Vídeo mais visto do período</dt><dd>${exact(tt.bestViews)} views</dd>
+    </dl>
+    <p class="sub">Período: ${tt.period}</p>
+  </article>`;
+
+
+document.getElementById("highlights").innerHTML = [
+  { img: "kit/marco-2000.jpg", alt: "Cartaz lambe-lambe laranja com o número 2.000" },
+  { v: "+" + exact(ig.newFollowers), t: "novos seguidores em 30 dias", strip: "o perfil quase dobrou", hot: true },
+  { v: "65 mil", t: "pessoas alcançadas com o post do sorteio, o maior do perfil", strip: "sorteio" },
+  { v: "19,5 mil", t: "views num carrossel educativo, o 5K de 30 minutos", strip: "5K de 30 min" },
+  { v: "R$ 3 mil", t: "em vendas pelo meu cupom da Hound em um mês", strip: "parceria", hot: true },
+  { v: ig.nonFollowers.toLocaleString("pt-BR") + "%", t: "das views vêm de quem ainda não me segue", strip: "alcance novo" }
+].map((h, i) => h.img
+  ? `<figure class="poster img"><img src="${esc(h.img)}" alt="${esc(h.alt)}" loading="lazy"></figure>`
+  : `<div class="poster${h.hot ? " hot" : ""}"><span class="strip">${esc(h.strip)}</span><b>${esc(h.v)}</b><span>${esc(h.t)}</span></div>`).join("");
+document.getElementById("goal").textContent = DATA.goal;
+
+document.getElementById("splits").innerHTML = DATA.splits.map(s => s.time
+  ? `<li><span class="dist">${esc(s.dist)}</span><span class="race">recorde pessoal</span><span class="time">${esc(s.time)}</span></li>`
+  : `<li class="next"><span class="dist">${esc(s.dist)}</span><span class="race">maio de 2027</span><span class="time loading">carregando</span></li>`).join("");
+
+const MONTHS = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const todayRio = () => { const p = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date()); return Date.parse(p + "T00:00:00Z"); };
+const renderRaces = () => {
+  const t0 = todayRio();
+  const list = DATA.races
+    .map(r => ({ ...r, days: r.date ? Math.round((Date.parse(r.date + "T00:00:00Z") - t0) / 864e5) : null }))
+    .filter(r => r.days === null || r.days >= 0);
+  document.getElementById("races").innerHTML = list.map(r => {
+    const when = r.date ? (() => { const [y, m, d] = r.date.split("-"); return `${Number(d)} de ${MONTHS.at(Number(m) - 1)} de ${y}`; })() : esc(r.when || "Data a confirmar");
+    const count = r.days === null ? `<b>Em breve</b>` : r.days === 0 ? `<b>É hoje</b>` : `<b>${r.days}</b><span>${r.days === 1 ? "dia" : "dias"} para a largada</span>`;
+    return `<article class="bib${r.goal ? " goal" : ""}"><span class="dist">${esc(r.distance)}</span><span class="rname">${esc(r.name)}</span><span class="rdate">${when}</span><div class="count">${count}</div></article>`;
+  }).join("");
+};
+renderRaces();
+setInterval(renderRaces, 60 * 60 * 1000);
+
+const bars = (title, rows) => {
+  const max = Math.max(...rows.map(r => r.pct));
+  return `<div><h3>${title}</h3><div class="bars num">${rows.map(r => `
+    <div class="bar${r.pct === max ? " top" : ""}"><span class="label">${esc(r.label)}</span>
+      <span class="track"><span class="fill" style="display:block;width:${(r.pct / max * 100).toFixed(1)}%"></span></span>
+      <span class="pct">${r.pct.toLocaleString("pt-BR", { minimumFractionDigits: 1 })}%</span></div>`).join("")}</div></div>`;
+};
+document.getElementById("audience").innerHTML =
+  bars("Idade", DATA.ages) + bars("Gênero", DATA.gender) + bars("Cidades", DATA.cities);
+
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
+const PROFILE = "https://www.instagram.com/faladelecorredor/";
+const screen = p => {
+  const media = p.video
+    ? `<video src="${esc(p.video)}" poster="${esc(p.img)}" muted loop playsinline autoplay preload="metadata" aria-label="${esc(p.alt)}"></video>`
+    : `<img src="${esc(p.img)}" alt="${esc(p.alt)}" loading="lazy"><span class="play"><span>${PLAY}</span></span>`;
+  const tag = `<span class="tag">${esc(p.type)} · ${esc(p.date)}</span>`;
+  return p.video
+    ? `<div class="scr">${media}${tag}</div>`
+    : `<a class="scr" href="${esc(p.url || PROFILE)}" target="_blank" rel="noopener" aria-label="Ver no Instagram: ${esc(p.alt)}">${media}${tag}</a>`;
+};
+document.getElementById("posts").innerHTML = DATA.posts.map(p => `
+  <figure class="phone">${screen(p)}
+    <span class="views">${fmt(p.big ?? p.views)} <small>${esc(p.bigLabel || "visualizações")}</small></span>${p.gain ? `<span class="gain">${esc(p.gain)}</span>` : ""}<figcaption>${p.reach ? fmt(p.reach) + " contas alcançadas · " : ""}${esc(p.note)}</figcaption></figure>`).join("");
+document.getElementById("partner-posts").innerHTML = DATA.partnerPosts.map(p => `
+  <figure class="phone">${screen(p)}
+    <span class="ptitle">${esc(p.brand)}</span><figcaption><strong>${esc(p.title)}.</strong> ${esc(p.note)}</figcaption></figure>`).join("");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".phone video").forEach(v => { if (reduce) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; } });
+
+document.getElementById("brands").innerHTML = DATA.brands.map(b => `
+  <div class="brand"><strong><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a></strong><span class="seg">${esc(b.segment)}</span><p><span class="code">${esc(b.code)}</span> ${esc(b.off)} off${b.result ? `<br><b>${esc(b.result)}</b>` : ""}</p></div>`).join("");
+
+document.getElementById("packs").innerHTML = DATA.packs.map(p => `
+  <article class="pack"><h3>${esc(p.name)}</h3><p>${esc(p.body)}</p><p class="for">Ideal para: ${esc(p.for)}</p></article>`).join("");
+
+const btn = document.getElementById("copy");
+btn.addEventListener("click", () => {
+  const text = document.getElementById("mail").textContent;
+  const done = () => { btn.textContent = "Copiado"; setTimeout(() => btn.textContent = "Copiar e-mail", 1800); };
+  const fallback = () => { const r = document.createRange(); r.selectNodeContents(document.getElementById("mail")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Selecionado, use copiar"; };
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+});
+</script>
+
+</body></html>
