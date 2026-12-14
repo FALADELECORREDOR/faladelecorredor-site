@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/faladelecorredor/",
   "tiktok": "https://www.tiktok.com/@faladelecorredor",
   "strava": "https://www.strava.com/athletes/1201524984",
-  "updated": "2026-11-28",
+  "updated": "2026-12-14",
   "stravaFollow": "https://www.strava.com/athletes/1201524984"
  },
  "promobar": [
@@ -40,13 +40,13 @@
    "label": "das visualizações vêm de quem ainda não me segue"
   },
   {
-   "value": "-31 kg",
-   "label": "de 120 kg para 89 kg correndo"
+   "value": "-33 kg",
+   "label": "de 120 kg para 87 kg correndo"
   }
  ],
  "instagram": {
   "period": "30/10 a 28/11/2026",
-  "followers": "2.479",
+  "followers": "2.531",
   "views": "148,4 mil",
   "engaged": "3,5 mil",
   "nonFollowers": "66,7%",
@@ -314,15 +314,15 @@
    "date": "2026-12-06",
    "name": "Circuito das Estações · Verão",
    "distance": "10K",
-   "status": "inscrito",
-   "result": ""
+   "status": "feita",
+   "result": "Fiz caminhando, 5,1 km, ainda na volta da lesão."
   },
   {
    "date": "2026-12-31",
    "name": "Corrida de Vera Cruz",
    "distance": "15K",
    "status": "inscrito",
-   "result": "A última prova de 2026."
+   "result": "A última prova de 2026, se o joelho liberar."
   },
   {
    "date": "2027-01-20",
@@ -597,9 +597,9 @@
   ]
  },
  "stravaEmbeds": [
-  "21155014994",
-  "21105082953",
-  "21044688344"
+  "21317283792",
+  "21270718021",
+  "21249958826"
  ],
  "diaryEps": [
   {

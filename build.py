@@ -253,7 +253,7 @@ def marcas():
         return '<div class="bars">' + ''.join(f'<div class="bar"><span>{e(k)}</span><span class="tr"><i style="width:{v / mx * 100:.0f}%"></i></span><b>{str(v).replace(".", ",")}%</b></div>' for k, v in rows) + '</div>'
     packs = ''.join(f'<div class="pack"><h3>{e(p["name"])}</h3><p style="margin:0">{e(p["body"])}</p><span class="for">Ideal para: {e(p["for"])}</span></div>' for p in D['packs'])
     body = f'''
-<section class="phero"><div class="txt"><p class="eyebrow">Mídia kit · novembro de 2026</p><h1 class="display">Corre junto<br>com a gente</h1>
+<section class="phero"><div class="txt"><p class="eyebrow">Mídia kit · dezembro de 2026</p><h1 class="display">Corre junto<br>com a gente</h1>
 <p class="lead">Publicitário, pós-graduado em influência digital e corredor amador. Penso a peça com olhar de marca e entrego com cara de quem usa de verdade.</p>
 <div class="btns" style="justify-content:flex-start"><a class="btn" href="#contato">Falar comigo</a><a class="btn ghost" href="#numeros">Ver números</a></div></div>
 {img("prova-rua", "Jorge correndo em prova de rua com regata preta", eager=True)}</section>

@@ -1,53 +1,54 @@
 [
  {
-  "id": "21164186191",
-  "date": "29 nov",
-  "name": "Caminhada matinal",
-  "type": "Caminhada",
-  "dist": "3,0 km",
-  "time": "40 min",
-  "pace": "13:25 /km"
- },
- {
-  "id": "21155014994",
-  "date": "28 nov",
-  "name": "Caminhada na areia",
-  "type": "Caminhada",
-  "dist": "3,5 km",
-  "time": "1h03",
-  "pace": "17:51 /km"
- },
- {
-  "id": "21141533437",
-  "date": "27 nov",
-  "name": "Musculação",
+  "id": "21330814959",
+  "date": "13 dez",
+  "name": "Musculação no Domingão",
   "type": "Musculação",
-  "time": "50 min",
-  "desc": "Inferiores: adutora, abdutora, extensora, flexora, elevação pélvica."
+  "time": "49 min",
+  "desc": "Peitoral e ombro."
  },
  {
-  "id": "21138241355",
-  "date": "26 nov",
-  "name": "Musculação",
-  "type": "Musculação",
-  "time": "44 min",
-  "desc": "Costas, peito, ombro e prancha."
- },
- {
-  "id": "21118125834",
-  "date": "25 nov",
-  "name": "Pilates",
-  "type": "Pilates",
-  "time": "1h01",
-  "desc": "Fortalecimento de inferiores."
- },
- {
-  "id": "21105082953",
-  "date": "24 nov",
-  "name": "Corrida matinal",
+  "id": "21317283792",
+  "date": "12 dez",
+  "name": "Treino de sábado",
   "type": "Corrida",
   "dist": "4,1 km",
-  "time": "49 min",
+  "time": "47 min",
+  "pace": "11:25 /km",
+  "desc": "6 trotes de 2 min para sentir o joelho, com caminhada entre eles."
+ },
+ {
+  "id": "21312839268",
+  "date": "11 dez",
+  "name": "Bike indoor",
+  "type": "Bike",
+  "time": "24 min",
+  "desc": "Voltando a pedalar para manter o cardio."
+ },
+ {
+  "id": "21295328468",
+  "date": "10 dez",
+  "name": "Caminhada no asfalto",
+  "type": "Caminhada",
+  "dist": "4,3 km",
+  "time": "51 min",
   "pace": "11:57 /km"
+ },
+ {
+  "id": "21284085822",
+  "date": "9 dez",
+  "name": "Pilates matinal",
+  "type": "Pilates",
+  "time": "42 min"
+ },
+ {
+  "id": "21270718021",
+  "date": "8 dez",
+  "name": "Caminhada na areia",
+  "type": "Caminhada",
+  "dist": "2,5 km",
+  "time": "39 min",
+  "pace": "15:25 /km",
+  "desc": "Treino na Praia do Recreio."
  }
 ]
