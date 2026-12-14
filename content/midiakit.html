@@ -329,7 +329,7 @@ a:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
 .feedv2 img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:640px){.feedv2{grid-template-columns:repeat(2,minmax(0,1fr))}.herofoto{aspect-ratio:4/5;max-height:none}.herofoto img{object-position:50% 25%}}
 </style>
-<style>.siteback{position:fixed;top:max(12px,env(safe-area-inset-top,0px));left:12px;z-index:50;font:700 12px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;background:#181614;color:#eee8dc;text-decoration:none;padding:9px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}.siteback:hover,.siteback:focus-visible{background:#e8541e;color:#181614}</style><a class="siteback" href="/">&#8592; Site</a><main class="wrap" id="kit">
+<style>.brand strong a:has(.blogo){border-bottom:0}.blogo{display:block;height:40px;width:auto;max-width:170px;object-fit:contain;object-position:left center}.siteback{position:fixed;top:max(12px,env(safe-area-inset-top,0px));left:12px;z-index:50;font:700 12px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;background:#181614;color:#eee8dc;text-decoration:none;padding:9px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}.siteback:hover,.siteback:focus-visible{background:#e8541e;color:#181614}</style><a class="siteback" href="https://www.faladelecorredor.com.br/">&#8592; Site</a><main class="wrap" id="kit">
   <header class="hero">
     <figure class="herofoto"><img src="kit/hero-foto.jpg" alt="Jorge sorrindo durante um treino, de boné branco e óculos espelhados" width="1600" height="1000"><figcaption><span class="mono">Mídia kit · Dez 2026 · Rio de Janeiro</span><h1 class="name">fala dele, corredor</h1><span class="hand">amador pra amador, rumo aos 21K</span></figcaption></figure>
     <div class="intro-row">
@@ -418,7 +418,7 @@ a:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
 
   <section aria-labelledby="h-marcas">
     <h2 id="h-marcas">Marcas que correm comigo</h2>
-    <div><div class="brands-head" aria-hidden="true"><span>Marca</span><span>Segmento</span><span>Cupom</span></div>
+    <div><div class="brands-head" aria-hidden="true"><span>Marca</span><span>Segmento</span><span>Cupom ou benefício</span></div>
     <div class="brands" id="brands"></div></div>
   </section>
 
@@ -502,10 +502,12 @@ const DATA = {
     { brand: "Viggi", title: "Amor nos primeiros 12 km", img: "kit/partner-viggi.jpg", alt: "Jorge na orla usando o óculos Viggi Mask Race Sunset", type: "Reels", date: "03/10", note: "Anúncio da parceria com o Mask Race Sunset, testado em 12 km de chuva e vento.", url: "https://www.instagram.com/faladelecorredor/reel/DeC2-v2pfZ6/" }
   ],
   brands: [
-    { name: "Hound Running", segment: "Vestuário esportivo e acessórios de corrida", url: "https://houndrunning.com.br/", code: "FALADELE", off: "15%", result: "Quase R$ 3 mil em vendas pelo meu cupom em um mês." },
-    { name: "Viggi", segment: "Óculos e acessórios", url: "https://viggibr.com.br/", code: "FALADELECORREDOR", off: "10%" },
-    { name: "Dobro", segment: "Suplementação: géis de carboidrato, creatina e sais", url: "https://soudobro.com.br/", code: "DOBROFALADELECORREDOR", off: "15%" },
-    { name: "Correndo em Foco", segment: "Fotos de provas de corrida, pela Banlek", url: "https://banlek.com/correndoemfoco", code: "FALADELECORREDOR15", off: "15%" }
+    { name: "Hound Running", segment: "Vestuário esportivo e acessórios de corrida", url: "https://houndrunning.com.br/", logo: "logos/hound.svg", code: "FALADELE", off: "15%", result: "Quase R$ 3 mil em vendas pelo meu cupom em um mês." },
+    { name: "Viggi", segment: "Óculos e acessórios", url: "https://viggibr.com.br/", logo: "logos/viggi.svg", code: "FALADELECORREDOR", off: "10%" },
+    { name: "Dobro", segment: "Suplementação: géis de carboidrato, creatina e sais", url: "https://soudobro.com.br/", logo: "logos/dobro.svg", code: "DOBROFALADELECORREDOR", off: "15%" },
+    { name: "Correndo em Foco", segment: "Fotos de provas de corrida, pela Banlek", url: "https://banlek.com/correndoemfoco", logo: "logos/correndoemfoco.svg", code: "FALADELECORREDOR15", off: "15%" },
+    { name: "Hope", segment: "Assessoria de corrida", url: "https://www.instagram.com/equipehopeperformance", logo: "logos/hope.svg", perk: "Minha assessoria: treino personalizado rumo à Meia do Rio" },
+    { name: "Levitare", segment: "Pilates e fisioterapia", url: "https://www.instagram.com/levitarepilatesefisio", logo: "logos/levitare.svg", perk: "5% OFF na fisioterapia e na 1ª mensalidade de Pilates, falando que veio pelo FDC" }
   ],
   packs: [
     { name: "Stories", body: "De 3 a 5 stories em um dia, com link ou cupom.", for: "Primeiro teste com a marca" },
@@ -613,7 +615,7 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.querySelectorAll(".phone video").forEach(v => { if (reduce) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; } });
 
 document.getElementById("brands").innerHTML = DATA.brands.map(b => `
-  <div class="brand"><strong><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a></strong><span class="seg">${esc(b.segment)}</span><p><span class="code">${esc(b.code)}</span> ${esc(b.off)} off${b.result ? `<br><b>${esc(b.result)}</b>` : ""}</p></div>`).join("");
+  <div class="brand"><strong><a href="${esc(b.url)}" target="_blank" rel="noopener" aria-label="${esc(b.name)}">${b.logo ? `<img class="blogo" src="${esc(b.logo)}" alt="${esc(b.name)}" loading="lazy">` : esc(b.name)}</a></strong><span class="seg">${esc(b.segment)}</span><p>${b.code ? `<span class="code">${esc(b.code)}</span> ${esc(b.off)} off` : esc(b.perk || "")}${b.result ? `<br><b>${esc(b.result)}</b>` : ""}</p></div>`).join("");
 
 document.getElementById("packs").innerHTML = DATA.packs.map(p => `
   <article class="pack"><h3>${esc(p.name)}</h3><p>${esc(p.body)}</p><p class="for">Ideal para: ${esc(p.for)}</p></article>`).join("");
