@@ -250,6 +250,17 @@
    "off": "10% OFF",
    "promos": [],
    "logo": "dobro"
+  },
+  {
+   "name": "Correndo em Foco",
+   "short": "CORRENDO EM FOCO",
+   "segment": "Fotos de provas de corrida, vendidas pela Banlek",
+   "img": "",
+   "url": "https://banlek.com/correndoemfoco",
+   "code": "FALADELECORREDOR15",
+   "off": "15% OFF",
+   "promos": [],
+   "logo": "correndoemfoco"
   }
  ],
  "team": [

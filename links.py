@@ -12,9 +12,9 @@ def links_page():
            f'<a class="ic tt" href="{S["tiktok"]}" target="_blank" rel="noopener" aria-label="TikTok"><img src="img/ic-tiktok.png" alt=""></a>'
            f'<a class="ic" href="mailto:{S["email"]}" aria-label="E-mail">{ICON["em"]}</a>'
            f'<a class="ic sv" href="{S["strava"]}" target="_blank" rel="noopener" aria-label="Strava"><img src="img/ic-strava.png" alt=""><img class="w" src="img/ic-strava-word.png" alt="Strava"></a>')
-    DESC = {'Viggi': 'Óculos com lente polarizada UV400', 'Hound Running': 'Camisetas, regatas e shorts de corrida', 'Dobro': 'Suplementação esportiva à base de plantas'}
+    DESC = {'Viggi': 'Óculos com lente polarizada UV400', 'Hound Running': 'Camisetas, regatas e shorts de corrida', 'Dobro': 'Suplementação esportiva à base de plantas', 'Correndo em Foco': 'Suas fotos de prova com desconto'}
     cup = ''
-    for b in sorted(D['brands'], key=lambda b: ['Viggi', 'Hound Running', 'Dobro'].index(b['name'])):
+    for b in sorted(D['brands'], key=lambda b: ['Viggi', 'Hound Running', 'Dobro', 'Correndo em Foco'].index(b['name'])):
         sm = ' class="sm"' if len(b['code']) > 16 else ''
         cup += (f'<div class="lk-c"><a class="lk-row" href="{b["url"]}" target="_blank" rel="noopener">{logo(b["logo"])}<p class="lk-seg">{e(DESC.get(b["name"], b["segment"]))}</p></a>'
                 f'<div class="lk-cb"><code{sm}>{e(b["code"])}</code><span>{e(b["off"])}</span><button class="copy" data-code="{e(b["code"])}">Copiar</button>'
